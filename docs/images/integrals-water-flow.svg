@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img" aria-labelledby="title desc">
+  <title id="title">流量と水量</title>
+  <desc id="desc">0分で毎分4リットル、10分で毎分8リットルに直線的に増える架空例。グラフ下の台形の面積は60リットル。下端の短冊は台形内に収まる近似例。</desc>
+  <rect width="400" height="300" rx="12" fill="#fff"/>
+  <g font-family="Arial, 'Noto Sans JP', sans-serif" fill="#182230">
+    <text x="200" y="29" text-anchor="middle" font-size="21" font-weight="700">流量と10分の水量</text>
+    <text x="52" y="58" font-size="20" font-weight="600">流量（L/分）</text>
+    <path d="M60 80V220H380" fill="none" stroke="#435166" stroke-width="1.8"/>
+    <path d="M60 150H380M60 80H380" fill="none" stroke="#d7dee8" stroke-width="1" stroke-dasharray="3 4"/>
+    <path d="M60 150L380 80V220H60Z" fill="#dceeff"/>
+    <g fill="#a9cee9" stroke="#1769aa" stroke-width="1.1">
+      <rect x="60" y="150" width="53.333" height="70"/>
+      <rect x="113.333" y="138.333" width="53.333" height="81.667"/>
+      <rect x="166.666" y="126.666" width="53.333" height="93.334"/>
+      <rect x="219.999" y="114.999" width="53.333" height="105.001"/>
+      <rect x="273.332" y="103.332" width="53.333" height="116.668"/>
+      <rect x="326.665" y="91.665" width="53.335" height="128.335"/>
+    </g>
+    <path d="M60 150L380 80" fill="none" stroke="#145f99" stroke-width="3"/>
+    <text x="70" y="143" font-size="20" font-weight="700">4</text>
+    <text x="373" y="73" text-anchor="end" font-size="20" font-weight="700">8</text>
+    <text x="60" y="244" text-anchor="middle" font-size="20">0</text>
+    <text x="380" y="244" text-anchor="middle" font-size="20">10</text>
+    <text x="220" y="267" text-anchor="middle" font-size="20" font-weight="600">時間（分）</text>
+    <rect x="127" y="170" width="187" height="30" rx="5" fill="#fff" stroke="#9bb4c8"/>
+    <text x="220" y="192" text-anchor="middle" font-size="20" font-weight="700" fill="#155c91">台形の面積 = 60 L</text>
+    <text x="60" y="292" font-size="18" fill="#35465a">短冊は近似図（合計とは別）</text>
+    <text x="380" y="292" text-anchor="end" font-size="18" fill="#35465a">架空例</text>
+  </g>
+</svg>

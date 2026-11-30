@@ -4,6 +4,7 @@ nav:
   - ホーム: index.md
   - 統計学:
       - 統計検定2級・学習まとめ: statistics_l2.md
+      - 積分って、いつ使うの？: integrals-in-everyday-life.md
       - 記述統計:
           - 1変数記述統計: univariate-descriptive-statistics.md
           - 2変数記述統計: bivariate-descriptive-statistics.md
