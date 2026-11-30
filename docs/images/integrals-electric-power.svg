@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="310" viewBox="0 0 400 310" role="img" aria-labelledby="title desc">
+  <title id="title">電力と電力量</title>
+  <desc id="desc">0から1時間は0.5キロワット、1から2時間は1.0キロワットの架空例。各段差領域の高さは厳密に1対2で、面積は0.5と1.0キロワット時、合計1.5キロワット時。</desc>
+  <rect width="400" height="310" rx="12" fill="#fff"/>
+  <g font-family="Arial, 'Noto Sans JP', sans-serif" fill="#182230">
+    <text x="200" y="29" text-anchor="middle" font-size="21" font-weight="700">電力から電力量へ</text>
+    <text x="52" y="58" font-size="20" font-weight="600">電力（kW）</text>
+    <path d="M60 78V210H380" fill="none" stroke="#435166" stroke-width="1.8"/>
+    <path d="M60 144H380M60 78H380" fill="none" stroke="#d7dee8" stroke-width="1" stroke-dasharray="3 4"/>
+    <rect x="60" y="144" width="160" height="66" fill="#bfe4d0"/>
+    <rect x="220" y="78" width="160" height="132" fill="#c8def7"/>
+    <path d="M60 144H220V78H380" fill="none" stroke="#1769aa" stroke-width="3" stroke-linejoin="round"/>
+    <text x="140" y="183" text-anchor="middle" font-size="20" font-weight="700" fill="#155c48">0.5 kWh</text>
+    <text x="300" y="151" text-anchor="middle" font-size="20" font-weight="700" fill="#155c91">1.0 kWh</text>
+    <text x="52" y="151" text-anchor="end" font-size="20">0.5</text>
+    <text x="52" y="85" text-anchor="end" font-size="20">1.0</text>
+    <text x="60" y="234" text-anchor="middle" font-size="20">0</text>
+    <text x="220" y="234" text-anchor="middle" font-size="20">1</text>
+    <text x="380" y="234" text-anchor="middle" font-size="20">2</text>
+    <text x="220" y="255" text-anchor="middle" font-size="20">時間（h）</text>
+    <text x="220" y="280" text-anchor="middle" font-size="20" font-weight="700" fill="#155c91">合計 0.5 + 1.0 = 1.5 kWh</text>
+    <text x="380" y="304" text-anchor="end" font-size="18" fill="#35465a">説明用の架空例</text>
+  </g>
+</svg>
