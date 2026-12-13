@@ -11,6 +11,7 @@ nav:
       - 分析の落とし穴:
           - 切断効果: truncation-effect.md
           - シンプソンのパラドックス: simpsons-paradox.md
+          - F値・p値・効果量の落とし穴: anova-significance-effect-size-pitfall.md
   - データサイエンス:
       - 統計検定DS発展・勉強メモ: ds_dev.md
       - 機械学習:

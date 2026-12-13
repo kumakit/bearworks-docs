@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="405" viewBox="0 0 400 405" role="img" aria-labelledby="title desc">
+  <title id="title">平方和から効果量とF値を求める2経路</title>
+  <desc id="desc">群間SS（200）と群内SS（9,800）から、SS同士を足して全体SS（10,000）に対する構成比η²=2%を求める経路と、それぞれの自由度dfで割って群間MS（100）と群内MS（約33.0）の比F≈3.03を求める経路に分かれ、MS同士は足さないことを示す図</desc>
+  <rect x="0" y="0" width="400" height="405" rx="12" fill="#fff"/>
+  <g font-family="Arial, 'Noto Sans JP', sans-serif">
+    <text x="200" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#182230">平方和から効果量とF値を求める2経路</text>
+    <text x="106" y="72" text-anchor="middle" font-size="18" font-weight="600" fill="#a43c10">群間SS = 200</text>
+    <text x="293" y="72" text-anchor="middle" font-size="18" font-weight="600" fill="#175b95">群内SS = 9,800</text>
+    <path d="M368 85 H16 V272 H28 M21 265 L28 272 L21 279" stroke="#a43c10" stroke-width="2" fill="none"/>
+    <path d="M16 153 H28 M21 146 L28 153 L21 160" stroke="#175b95" stroke-width="2" fill="none"/>
+    <rect x="31" y="105" width="361" height="100" rx="10" fill="#e6f2ff"/>
+    <text x="200" y="130" text-anchor="middle" font-size="18" font-weight="600" fill="#175b95">SSを足して構成比を算出</text>
+    <text x="200" y="161" text-anchor="middle" font-size="18" font-weight="600" fill="#182230">200 + 9,800 = 10,000</text>
+    <text x="200" y="189" text-anchor="middle" font-size="20" font-weight="600" fill="#175b95">η² = 200 / 10,000 = 2%</text>
+    <rect x="31" y="216" width="361" height="112" rx="10" fill="#fff1e7"/>
+    <text x="200" y="243" text-anchor="middle" font-size="18" font-weight="600" fill="#a43c10">自由度で割りMSの比を算出</text>
+    <text x="113" y="274" text-anchor="middle" font-size="17" font-weight="600" fill="#182230">200 / 2 = 100</text>
+    <text x="289" y="274" text-anchor="middle" font-size="17" font-weight="600" fill="#182230">9,800 / 297 ≈ 33.0</text>
+    <text x="211" y="310" text-anchor="middle" font-size="18" font-weight="600" fill="#a43c10">F = (200 / 2) / (9,800 / 297) ≈ 3.03</text>
+    <text x="200" y="358" text-anchor="middle" font-size="18" font-weight="600" fill="#a43c10">自由度で割った平均平方同士</text>
+    <text x="200" y="383" text-anchor="middle" font-size="18" font-weight="600" fill="#a43c10">（群間MSと群内MS）は加算しない</text>
+  </g>
+</svg>
