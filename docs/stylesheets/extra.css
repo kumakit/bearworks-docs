@@ -46,8 +46,13 @@
   margin-top: 1rem;
 }
 
+/* 表内の KaTeX の読み上げ用要素を表のスクロール範囲に収める */
+.md-content__inner:has(.anova-chart) .md-typeset__scrollwrap {
+  position: relative;
+}
+
 @media (max-width: 600px) {
-  .md-content__inner:has(.integrals-chart) {
+  .md-content__inner:has(.integrals-chart, .anova-chart) {
     padding-inline: 0.6rem;
   }
 }
