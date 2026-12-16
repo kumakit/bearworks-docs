@@ -108,6 +108,9 @@ scikit-learnの手書き数字データ **1,797枚**を学習用80%・検証用2
 
 どちらを重視すべきかは業務の性質によります。障害の初動対応なら、見逃しを減らしたいかもしれません。一方で、誤検知が多すぎると担当者が通知に疲れてしまいます。**良いモデルの基準は、正解率の数字だけでは決められません。**
 
+!!! tip "アプリで体験する：しきい値オペレーター"
+    「全部『通常』と答えるだけで正解率99%」になる様子や、Precision・Recall がどう動くかは、Webアプリ [しきい値オペレーター](https://apps.bearworks.uk/Threshold_Operator) で操作しながら確かめられます。ステージ①「Accuracy 99% の罠」が、この節の例と同じ状況です。データは乱数で作った架空のものです。
+
 !!! note "予測と施策効果は別の問い"
     「緊急問い合わせを予測できるか」と「分類機能を導入した結果、対応時間が短くなったか」は別の問題です。後者を確かめるには、導入前後の条件や比較方法も含めた検証設計が必要になります。
 
@@ -146,6 +149,7 @@ uv run --no-project --with scikit-learn==1.8.0 --with matplotlib==3.10.8 python 
 
 - [前編①：Kaggleから学ぶランダムフォレスト](random-forest-from-kaggle.md)
 - [前編②：多項ロジスティック回帰の判断を覗く](multinomial-logistic-regression-from-kaggle.md)
+- [体験アプリ：しきい値オペレーター（不均衡データの評価指標・しきい値・誤判定コスト）](https://apps.bearworks.uk/Threshold_Operator)
 - [Kaggle Digit Recognizer の学習・実験ログ](https://github.com/kumakit/kaggle/blob/main/001_digit-recognizer/learning-log.md)
 - [scikit-learn：load_digits（データの出典）](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html)
 - [scikit-learn：confusion_matrix](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.confusion_matrix.html)
