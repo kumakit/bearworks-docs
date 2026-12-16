@@ -97,6 +97,9 @@
 
 問い合わせの緊急度分類なら、**緊急案件を見逃した場合の損失**と、**通常案件を誤って緊急扱いした場合の損失**を比べる必要があります。たとえば1日20件の問い合わせなら、人が6件確認する運用は現実的かもしれません。一方で1日20万件となると、3割を人手で確認するのは難しいでしょう。
 
+!!! tip "アプリで体験する：損失からしきい値を決める"
+    見逃しと誤検知の損失を金額で置いたとき、最適なしきい値がどこに来るかは、Webアプリ [しきい値オペレーター](https://apps.bearworks.uk/Threshold_Operator) のステージ②「しきい値を決めろ」で試せます。見逃しが高くつく場面と誤検知が高くつく場面で、最適なしきい値が 0.5 から逆向きに動く様子を確認できます。データは乱数で作った架空のものです。
+
 正解率そのものよりも、**自動処理率（Coverage）**と**自動処理したものの誤り率（Selective Risk）**をセットで考えると、運用を設計しやすくなります。
 
 !!! tip "本番導入の前に"
@@ -164,6 +167,7 @@ KaggleのDigit RecognizerではCNNで**公開スコア99.132%**を記録しま�
 - [第1回：ランダムフォレスト](random-forest-from-kaggle.md)
 - [第2回：多項ロジスティック回帰](multinomial-logistic-regression-from-kaggle.md)
 - [第3回：機械学習はどこで間違える？](machine-learning-error-analysis.md)
+- [体験アプリ：しきい値オペレーター（不均衡データの評価指標・しきい値・誤判定コスト）](https://apps.bearworks.uk/Threshold_Operator)
 - [Digit Recognizer：Kaggle実験記録](https://github.com/kumakit/kaggle/blob/main/001_digit-recognizer/learning-log.md)
 - [scikit-learn：RandomForestClassifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html)
 - [scikit-learn：確率の校正](https://scikit-learn.org/stable/modules/calibration.html)
