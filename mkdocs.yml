@@ -25,6 +25,10 @@ nav:
       - 独立と排反（問い合わせ・障害分析）: independence-mutual-exclusivity-in-operations.md
   - Bearworks Hub: https://bearworks.uk/
 
+# 外部記事の写しなど、手元の資料置き場。公開しない
+exclude_docs: |
+  /raw/
+
 theme:
   name: material
   custom_dir: overrides
