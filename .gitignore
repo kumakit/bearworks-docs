@@ -6,4 +6,7 @@ __pycache__/
 # Obsidian
 **/.obsidian/workspace*.json
 
+# 外部記事の写しなど、手元の資料置き場
+docs/raw/
+
 
