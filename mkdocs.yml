@@ -39,6 +39,7 @@ nav:
       - System RとDb2のデータ処理: system-r-db2.md
       - Db2のロックとコミット: db2-order-locks.md
       - ARIESとデータベースの障害復旧: aries-recovery.md
+      - 再送と二重登録を防ぐ技術: order-retry-idempotency.md
   - Bearworks Hub: https://bearworks.uk/
 
 # 外部記事の写しなど、手元の資料置き場。公開しない
