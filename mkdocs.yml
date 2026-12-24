@@ -36,6 +36,7 @@ nav:
       - Linux on IBM Z: ibm-linux-on-z.md
       - COBOL業務とWeb API: ibm-zos-connect.md
       - CICSと端末からの注文処理: cics-terminal-orders.md
+      - System RとDb2のデータ処理: system-r-db2.md
   - Bearworks Hub: https://bearworks.uk/
 
 # 外部記事の写しなど、手元の資料置き場。公開しない
