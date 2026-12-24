@@ -52,6 +52,14 @@ nav:
       - 日本の基幹システムの黄金期: japan-mainframe-golden-age.md
       - オープン化とダウンサイジング: japan-mainframe-downsizing.md
       - 日本勢のその後とAI時代の刷新: japan-mainframe-modernization.md
+      - データベース技術史（連載目次）: db-history-series.md
+      - 関係データベースの誕生: db-history-relational-model.md
+      - System R・SQLとDb2: db-history-system-r-db2.md
+      - OracleとSQL Server: db-history-oracle-sql-server.md
+      - PostgreSQLと拡張性: db-history-postgresql.md
+      - MySQLとWebサービス: db-history-mysql.md
+      - クラウドDBと分散SQL: db-history-cloud-database.md
+      - DremelからBigQueryへ: db-history-bigquery.md
   - Bearworks Hub: https://bearworks.uk/
 
 # 外部記事の写しなど、手元の資料置き場。公開しない
