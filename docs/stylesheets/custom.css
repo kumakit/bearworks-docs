@@ -60,8 +60,8 @@
   background-color: #f8f9fa;
 }
 
-/* System/360の記事の概念図は、文字色と背景色をテーマに合わせる */
-.md-typeset .system-360-diagram pre > code {
+/* 概念図の文字色と背景色をテーマに合わせる */
+.md-typeset :is(.system-360-diagram, .technical-diagram) pre > code {
   color: var(--md-code-fg-color);
   background-color: var(--md-code-bg-color);
 }
