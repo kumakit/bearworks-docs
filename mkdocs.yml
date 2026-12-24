@@ -44,6 +44,14 @@ nav:
       - IBM MQとメッセージキュー: ibm-mq-messaging.md
       - 非同期連携と結果整合性: eventual-consistency.md
       - メインフレームからクラウドへ: mainframe-to-cloud.md
+      - 日本のメインフレーム技術史（連載目次）: japan-mainframe-series.md
+      - 国産大型コンピュータFONTAC: japan-mainframe-fontac.md
+      - 富士通・日立とIBM互換Mシリーズ: japan-mainframe-m-series.md
+      - 富士通とアムダール: japan-mainframe-amdahl.md
+      - NECのACOS: japan-mainframe-acos.md
+      - 日本の基幹システムの黄金期: japan-mainframe-golden-age.md
+      - オープン化とダウンサイジング: japan-mainframe-downsizing.md
+      - 日本勢のその後とAI時代の刷新: japan-mainframe-modernization.md
   - Bearworks Hub: https://bearworks.uk/
 
 # 外部記事の写しなど、手元の資料置き場。公開しない
