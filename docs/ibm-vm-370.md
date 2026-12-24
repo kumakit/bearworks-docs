@@ -14,14 +14,14 @@ IBMが**1972年8月2日**に発表した**VM/370（Virtual Machine Facility/370�
 
 VM/370の**制御プログラム（CP）**は、物理的なSystem/370の上で動き、仮想マシンを作ります。各仮想マシンのOSには、それぞれCPU、メモリ、入出力装置があるように見えます。OSは自分の仮想マシンで起動し、その中のジョブを管理します。実際のCPUをどの仮想マシンに使わせるか、メモリや入出力をどう割り当てるかはCPが管理します。[1][2]
 
-<figure class="vm370-diagram">
-  <div class="vm370-diagram__guest">
+<figure class="system-diagram">
+  <div class="system-diagram__column">
     仮想マシンA<br>
     <strong>現行OS</strong><br>
     OS/MFT<br>
     本番処理
   </div>
-  <div class="vm370-diagram__guest">
+  <div class="system-diagram__column">
     仮想マシンB<br>
     <strong>新しいOS</strong><br>
     OS/VS1<br>
@@ -29,12 +29,12 @@ VM/370の**制御プログラム（CP）**は、物理的なSystem/370の上で�
   </div>
   <span aria-hidden="true">↕</span>
   <span aria-hidden="true">↕</span>
-  <div class="vm370-diagram__shared">
+  <div class="system-diagram__row">
     <strong>VM/370の制御プログラム（CP）</strong><br>
     CPU・メモリ・入出力の管理
   </div>
-  <span class="vm370-diagram__arrow" aria-hidden="true">↕</span>
-  <div class="vm370-diagram__shared">
+  <span class="system-diagram__arrow" aria-hidden="true">↕</span>
+  <div class="system-diagram__row">
     <strong>物理的なSystem/370 1台</strong><br>
     CPU・主記憶・ディスクなど
   </div>
@@ -58,6 +58,8 @@ VM/370の**制御プログラム（CP）**は、物理的なSystem/370の上で�
 | 仮想マシン | OSが起動できる、CPU・メモリ・入出力を備えた実行環境 | VM/370で現行OSと新しいOSを別々に動かす |
 
 これらの仕組みは組み合わせられます。VM/370のCPは仮想マシンにメモリを提供し、その仮想マシンで動くOS/VS1は、内部のプログラムに仮想記憶を提供できます。VM/370では、そうして分けた実行環境を使い、本番の給与計算を続けながら新しいOSで結果や運用手順を確かめられました。[1][2]
+
+続編の[MVSのアドレス空間](ibm-mvs.md)では、1つのOSの中で給与計算と在庫集計がそれぞれのアドレス空間を使う仕組みを紹介します。
 
 ## 参考資料
 

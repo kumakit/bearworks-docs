@@ -28,6 +28,7 @@ nav:
       - IBM 1401とエミュレーション: ibm-1401-emulation.md
       - System/370は、何を引き継ぎ、何を変えたのか？: ibm-system-370.md
       - IBM VM/370と仮想マシン: ibm-vm-370.md
+      - MVSのアドレス空間: ibm-mvs.md
   - Bearworks Hub: https://bearworks.uk/
 
 # 外部記事の写しなど、手元の資料置き場。公開しない

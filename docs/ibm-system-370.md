@@ -56,6 +56,8 @@ System/360が製品系列の中に共通の命令体系を設けたことで、S
 
 続編の[IBM VM/370と仮想マシン](ibm-vm-370.md)では、1台のSystem/370の上で、現行OSと新しいOSを一緒に動かす仕組みを見ていきます。
 
+仮想記憶を仕事ごとにどう分けるかは、[MVSのアドレス空間](ibm-mvs.md)で、給与計算と在庫集計を例に解説します。
+
 ## 参考資料
 
 1. IBM、[The IBM System/370](https://www.ibm.com/history/system-370)。System/370の開発と仮想記憶の発表時期。

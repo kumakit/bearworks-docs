@@ -66,8 +66,8 @@
   background-color: var(--md-code-bg-color);
 }
 
-/* 2台の仮想マシンと、それらが共有する制御プログラム・実機を表示する */
-.md-typeset .vm370-diagram {
+/* 2つの経路と共通の構成を並べて示す概念図 */
+.md-typeset .system-diagram {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.35rem 0.5rem;
@@ -76,18 +76,18 @@
   text-align: center;
 }
 
-.md-typeset .vm370-diagram :is(.vm370-diagram__guest, .vm370-diagram__shared) {
+.md-typeset .system-diagram :is(.system-diagram__column, .system-diagram__row) {
   padding: 0.5rem 0.4rem;
   border-radius: var(--custom-border-radius);
   color: var(--md-code-fg-color);
   background-color: var(--md-code-bg-color);
 }
 
-.md-typeset .vm370-diagram :is(.vm370-diagram__shared, .vm370-diagram__arrow, figcaption) {
+.md-typeset .system-diagram :is(.system-diagram__row, .system-diagram__arrow, figcaption) {
   grid-column: 1 / -1;
 }
 
-.md-typeset .vm370-diagram figcaption {
+.md-typeset .system-diagram figcaption {
   margin: 0.35rem 0 0;
   text-align: start;
 }
