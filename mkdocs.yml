@@ -40,6 +40,10 @@ nav:
       - Db2のロックとコミット: db2-order-locks.md
       - ARIESとデータベースの障害復旧: aries-recovery.md
       - 再送と二重登録を防ぐ技術: order-retry-idempotency.md
+      - 分散トランザクションと二相コミット: distributed-two-phase-commit.md
+      - IBM MQとメッセージキュー: ibm-mq-messaging.md
+      - 非同期連携と結果整合性: eventual-consistency.md
+      - メインフレームからクラウドへ: mainframe-to-cloud.md
   - Bearworks Hub: https://bearworks.uk/
 
 # 外部記事の写しなど、手元の資料置き場。公開しない
