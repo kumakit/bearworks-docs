@@ -58,6 +58,8 @@ MVSは、実行できる仕事にCPUを割り当てます。たとえば給与�
 
 前回のVM/370で分けた単位は、**OSを起動できる仮想マシン**でした。今回のMVSで分けた単位は、**1つのOSが管理する仕事のアドレス空間**です。この2つは組み合わせられます。VM/370の仮想マシンの中でMVSを起動し、そのMVSが給与計算と在庫集計にそれぞれのアドレス空間を用意する、という構成です。[1][5]
 
+続編の[24ビットから64ビットへの拡張](ibm-addressing-modes.md)では、一つのアドレス空間で指定できる範囲を、既存のプログラムを引き継ぎながらどう広げたかを見ていきます。
+
 ## 参考資料
 
 1. IBM（1973年11月）、[OS/VS2 Planning Guide for Release 2](https://bitsavers.trailing-edge.com/pdf/ibm/370/OS_VS2/Release_2_1973/GC28-0667-1_OS_VS2_Planning_Guide_for_Release_2_Nov73.pdf#page=13)、GC28-0667-1。Release 1との違い、複数の仮想アドレス空間、資源管理。

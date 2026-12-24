@@ -29,6 +29,11 @@ nav:
       - System/370は、何を引き継ぎ、何を変えたのか？: ibm-system-370.md
       - IBM VM/370と仮想マシン: ibm-vm-370.md
       - MVSのアドレス空間: ibm-mvs.md
+      - 24ビットから64ビットへの拡張: ibm-addressing-modes.md
+      - LPARとz/VMの二層の仮想化: ibm-lpar-zvm.md
+      - Parallel Sysplexとデータ共有: ibm-parallel-sysplex.md
+      - Linux on IBM Z: ibm-linux-on-z.md
+      - COBOL業務とWeb API: ibm-zos-connect.md
   - Bearworks Hub: https://bearworks.uk/
 
 # 外部記事の写しなど、手元の資料置き場。公開しない
