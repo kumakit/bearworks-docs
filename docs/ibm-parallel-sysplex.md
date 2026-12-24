@@ -27,7 +27,7 @@
   <span aria-hidden="true">↕</span>
   <div class="system-diagram__row">
     <strong>両方のDb2が利用</strong><br>
-    CFで更新を調整し、ディスクを共有
+    CFで調整し、ディスクを共有
   </div>
   <div class="system-diagram__column">
     <strong>CF</strong><br>
