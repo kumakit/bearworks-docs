@@ -60,6 +60,8 @@ MVSは、実行できる仕事にCPUを割り当てます。たとえば給与�
 
 続編の[24ビットから64ビットへの拡張](ibm-addressing-modes.md)では、一つのアドレス空間で指定できる範囲を、既存のプログラムを引き継ぎながらどう広げたかを見ていきます。
 
+[連載の目次へ戻る](ibm-mainframe-series.md)
+
 ## 参考資料
 
 1. IBM（1973年11月）、[OS/VS2 Planning Guide for Release 2](https://bitsavers.trailing-edge.com/pdf/ibm/370/OS_VS2/Release_2_1973/GC28-0667-1_OS_VS2_Planning_Guide_for_Release_2_Nov73.pdf#page=13)、GC28-0667-1。Release 1との違い、複数の仮想アドレス空間、資源管理。

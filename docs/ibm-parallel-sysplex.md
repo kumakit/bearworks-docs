@@ -48,6 +48,8 @@
 
 ここまで、アドレス空間、仮想マシン、LPAR、そして複数のOSの協調と、扱う単位を広げてきました。次回の[Linux on IBM Z](ibm-linux-on-z.md)では、同じ基盤上で異なる種類のOSを使い分ける例を見ていきます。
 
+[連載の目次へ戻る](ibm-mainframe-series.md)
+
 ## 参考資料
 
 1. IBM、[The z/OS sysplex](https://www.ibm.com/docs/en/zos-basic-skills?topic=sysplex-zos)。z/OS間の協調とCoupling Facility。

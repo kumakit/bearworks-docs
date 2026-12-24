@@ -36,6 +36,8 @@ IBMは、プログラムの実行時にどの幅でアドレスを解釈する�
 
 これは、[System/360](ibm-system-360.md)で命令の仕様を共通にした話とつながります。ここで引き継いだのは、既存プログラムがアドレスを解釈する規則です。次回の[LPARとz/VM](ibm-lpar-zvm.md)では、視点を実機全体に広げ、1台を複数の実行環境に分ける方法を取り上げます。
 
+[連載の目次へ戻る](ibm-mainframe-series.md)
+
 ## 参考資料
 
 1. IBM、[A brief history of virtual storage and 64-bit addressability](https://www.ibm.com/docs/en/zos-basic-skills?topic=storage-brief-history-virtual-64-bit-addressability)。System/370、System/370-XA、z/Architectureのアドレス範囲。

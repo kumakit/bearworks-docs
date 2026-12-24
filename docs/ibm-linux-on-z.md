@@ -45,6 +45,8 @@ Linuxは対応するLPARで直接起動でき、z/VM上のゲストとして動�
 
 Linux側で画面を用意すると、次に「既存の給与計算や在庫照会にどうアクセスするか」という問いが出てきます。最終回の[z/OS ConnectとREST API](ibm-zos-connect.md)では、既存の業務処理を新しいWebアプリから呼び出す例を取り上げます。
 
+[連載の目次へ戻る](ibm-mainframe-series.md)
+
 ## 参考資料
 
 1. IBM Developer、[The latest on open source software for IBM Z and LinuxONE](https://developer.ibm.com/blogs/the-latest-on-open-source-software-for-ibm-z-and-linuxone/)。メインフレームへのLinuxの移植と実行環境。

@@ -61,6 +61,8 @@ VM/370の**制御プログラム（CP）**は、物理的なSystem/370の上で�
 
 続編の[MVSのアドレス空間](ibm-mvs.md)では、1つのOSの中で給与計算と在庫集計がそれぞれのアドレス空間を使う仕組みを紹介します。
 
+[連載の目次へ戻る](ibm-mainframe-series.md)
+
 ## 参考資料
 
 1. IBM（1972年8月2日）、[Virtual Machine Facility/370の発表資料](https://www.ibm.com/support/pages/zvm/history/50th/vm370ann.pdf)、P72-91。対応OS、並行運用、OS移行支援。

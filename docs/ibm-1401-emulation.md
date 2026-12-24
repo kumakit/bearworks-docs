@@ -42,6 +42,8 @@ IBMの技術者は、読み出し専用の記憶装置に、1401の命令を実�
 
 次の記事では、[System/370が何を引き継ぎ、何を変えたのか](ibm-system-370.md)を、System/360との互換性と仮想記憶から見ていきます。
 
+[連載の目次へ戻る](ibm-mainframe-series.md)
+
 ## 参考資料
 
 1. IBM, [The IBM 1401](https://www.ibm.com/history/1401)。登場時期、企業での用途、パンチカードと磁気テープ。

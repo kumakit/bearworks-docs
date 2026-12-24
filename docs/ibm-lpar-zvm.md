@@ -45,6 +45,8 @@ LPARを作るときは、プロセッサを区画に専用で割り当てるか�
 
 次回の[Parallel Sysplex](ibm-parallel-sysplex.md)では、個別に起動した複数のz/OSが、データを共有して一つの業務を分担する仕組みを見ていきます。
 
+[連載の目次へ戻る](ibm-mainframe-series.md)
+
 ## 参考資料
 
 1. IBM Redbooks、[Virtualization Cookbook for IBM Z Volume 1: IBM z/VM 7.2](https://www.redbooks.ibm.com/redbooks/pdfs/sg248147.pdf#page=51)。PR/SMの論理区画とz/VMの二層構成。

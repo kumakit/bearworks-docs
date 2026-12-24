@@ -58,6 +58,8 @@ System/360が製品系列の中に共通の命令体系を設けたことで、S
 
 仮想記憶を仕事ごとにどう分けるかは、[MVSのアドレス空間](ibm-mvs.md)で、給与計算と在庫集計を例に解説します。
 
+[連載の目次へ戻る](ibm-mainframe-series.md)
+
 ## 参考資料
 
 1. IBM、[The IBM System/370](https://www.ibm.com/history/system-370)。System/370の開発と仮想記憶の発表時期。
