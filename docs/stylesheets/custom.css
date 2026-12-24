@@ -66,6 +66,11 @@
   background-color: var(--md-code-bg-color);
 }
 
+/* ダークモードの解説用SQLでは数値のコントラストを高める */
+[data-md-color-scheme="slate"] .md-typeset .technical-diagram.language-sql {
+  --md-code-hl-number-color: #f39a8e;
+}
+
 /* 2つの経路と共通の構成を並べて示す概念図 */
 .md-typeset .system-diagram {
   display: grid;
