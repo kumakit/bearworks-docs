@@ -23,6 +23,8 @@ nav:
           - CNNの学習済みフィルターを可視化する: cnn-learned-filters-feature-maps.md
   - 実務への応用:
       - 独立と排反（問い合わせ・障害分析）: independence-mutual-exclusivity-in-operations.md
+  - 技術史:
+      - IBM System/360が変えた企業システム: ibm-system-360.md
   - Bearworks Hub: https://bearworks.uk/
 
 # 外部記事の写しなど、手元の資料置き場。公開しない
