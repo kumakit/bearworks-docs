@@ -27,6 +27,7 @@ nav:
       - IBM System/360が変えた企業システム: ibm-system-360.md
       - IBM 1401とエミュレーション: ibm-1401-emulation.md
       - System/370は、何を引き継ぎ、何を変えたのか？: ibm-system-370.md
+      - IBM VM/370と仮想マシン: ibm-vm-370.md
   - Bearworks Hub: https://bearworks.uk/
 
 # 外部記事の写しなど、手元の資料置き場。公開しない
