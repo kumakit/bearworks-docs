@@ -37,6 +37,7 @@ nav:
       - COBOL業務とWeb API: ibm-zos-connect.md
       - CICSと端末からの注文処理: cics-terminal-orders.md
       - System RとDb2のデータ処理: system-r-db2.md
+      - Db2のロックとコミット: db2-order-locks.md
   - Bearworks Hub: https://bearworks.uk/
 
 # 外部記事の写しなど、手元の資料置き場。公開しない
