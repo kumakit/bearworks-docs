@@ -111,6 +111,8 @@ CICSからDb2を操作する構成なら、前回までの例と同様、CICSの
 
 ネットワークの不確実さに対して、通信、データベース、業務処理がそれぞれどう責任を分担しているのか。それは1980年代の分散コンピューティングの研究から、現代のシステム設計まで続くテーマです。
 
+次回の「[注文と会計、片方だけ成功したら？](distributed-two-phase-commit.md)」では、注文と会計など複数のシステムにまたがる更新の確定を考えます。
+
 ## 参考資料
 
 1. Andrew D. Birrell, Bruce Jay Nelson（1984年）、[Implementing Remote Procedure Calls](https://www.cs.cmu.edu/afs/cs/academic/class/15712-s19/www/papers/birrell84.pdf#page=12), *ACM Transactions on Computer Systems*, Vol. 2, No. 1, pp. 39–59。呼び出しIDと再送に伴う重複の検出（§3.2）。
