@@ -39,3 +39,7 @@
 ## 関連連載：LLMの技術史
 
 [LLMの技術史（全7回）](llm-history-series.md)では、計算技術を活用した言語モデルの発展を、GoogleのTransformerからAIエージェントまでたどります。
+
+## 関連連載：PCメーカー盛衰史
+
+[PCメーカー盛衰史（全7回）](pc-history-series.md)では、x86の普及からPCメーカーの競争、日本のノートPC、事業再編までを見ていきます。

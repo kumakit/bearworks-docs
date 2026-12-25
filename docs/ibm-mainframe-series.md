@@ -87,3 +87,7 @@
 [**IBMに挑んだ日本のコンピュータ産業（全7回）**](japan-mainframe-series.md)
 
 FONTACから富士通・日立のMシリーズ、NECのACOS、オープン化、さらに各社の現代の選択へと視点を広げます。
+
+## 関連連載：IBMのAI・データ分析史とPCメーカー盛衰史
+
+[IBMのAI・データ分析史（全6回）](ibm-ai-history-series.md)ではゲームAIから企業向け生成AIへと視点を広げます。[PCメーカー盛衰史（全7回）](pc-history-series.md)ではIBM PCの標準とPC事業の転換を追います。
