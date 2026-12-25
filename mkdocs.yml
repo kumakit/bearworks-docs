@@ -96,6 +96,26 @@ nav:
       - IBMのPC事業とLenovo: pc-history-ibm-lenovo.md
       - 日本のPCメーカー再編: pc-history-japan-reorganization.md
       - 現在のPC市場: pc-history-market-today.md
+      - UNIXからLinuxへ（連載目次）: unix-history-series.md
+      - MulticsとUNIXの誕生: unix-history-birth.md
+      - C言語とUNIXの設計思想: unix-history-portability.md
+      - BSDと商用UNIX、DEC・SGIの活躍: unix-history-bsd-commercial.md
+      - GNUとフリーソフトウェア運動: unix-history-gnu.md
+      - Linuxカーネルの誕生: unix-history-linux-kernel.md
+      - Debian・Red Hat・Ubuntu: unix-history-distributions.md
+      - Android・クラウド・コンテナ: unix-history-cloud.md
+      - AppleのOS再生史（連載目次）: apple-os-history-series.md
+      - 初代MacintoshとClassic Mac OS: apple-os-history-classic.md
+      - 次期OS開発Coplandの行き詰まり: apple-os-history-copland.md
+      - BeOS vs NeXTSTEP: apple-os-history-be-next.md
+      - Mach・BSDとMac OS Xの誕生: apple-os-history-osx.md
+      - iPhone・iPadへの継承: apple-os-history-mobile.md
+      - AppleとWindows NTの比較: apple-os-history-nt-comparison.md
+      - 日本のTRON技術史（連載目次）: tron-history-series.md
+      - 坂村健とTRONプロジェクト: tron-history-project.md
+      - BTRONと国産PC向けOSの挑戦: tron-history-btron.md
+      - ITRONと組み込み機器: tron-history-itron.md
+      - T-Kernel・IoT・国際標準: tron-history-tkernel.md
   - Bearworks Hub: https://bearworks.uk/
 
 # 外部記事の写しなど、手元の資料置き場。公開しない
