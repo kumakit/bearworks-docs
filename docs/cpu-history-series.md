@@ -43,3 +43,5 @@
 ## 関連連載：PCメーカー盛衰史
 
 [PCメーカー盛衰史（全7回）](pc-history-series.md)では、x86の普及からPCメーカーの競争、日本のノートPC、事業再編までを見ていきます。
+
+CPUを使うOSの技術史は、[UNIXからLinuxへ](unix-history-series.md)・[AppleのOS再生史](apple-os-history-series.md)・[日本のTRON技術史](tron-history-series.md)で扱います。

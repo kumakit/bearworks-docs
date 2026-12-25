@@ -37,3 +37,9 @@ PCの標準を広めたIBMは、なぜ後にThinkPadを含むPC事業を手放�
 ## 読み進める視点
 
 製品を開発する力、標準とソフトウェアの生態系、販売と保守、規模による効率化。PCの市場では、どこで価値を生むかという判断が企業の進路を変えてきました。[日本のメインフレーム技術史](japan-mainframe-series.md)で取り上げた、資産を継承しながら事業を転換するという問いにもつながるシリーズです。
+
+## 関連する技術史
+
+- [UNIXからLinuxへ](unix-history-series.md)
+- [AppleのOS再生史](apple-os-history-series.md)（Windows NTとの比較を含む）
+- [日本のTRON技術史](tron-history-series.md)
