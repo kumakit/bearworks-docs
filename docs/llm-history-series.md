@@ -43,3 +43,7 @@ LLMも、一つの企業がすべてを発明したのではなく、さまざ�
 ## 関連連載：PayPalとシリコンバレー
 
 [PayPalとシリコンバレー（全5回）](paypal-history-series.md)では、人材・資本が別の企業や産業へと広がる過程と、AI時代の決済基盤への展開を見ていきます。
+
+## 関連連載：IBMのAI・データ分析史
+
+[IBMのAI・データ分析史（全6回）](ibm-ai-history-series.md)では、Deep Blue、Watson、watsonxまでの異なるAI技術と企業向け事業の変化を見ていきます。
