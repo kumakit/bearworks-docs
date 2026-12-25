@@ -60,6 +60,13 @@ nav:
       - MySQLとWebサービス: db-history-mysql.md
       - クラウドDBと分散SQL: db-history-cloud-database.md
       - DremelからBigQueryへ: db-history-bigquery.md
+      - 電卓からCPUへ（連載目次）: cpu-history-series.md
+      - シャープ・カシオの電卓競争: cpu-history-calculator.md
+      - ビジコンとIntel: cpu-history-busicom.md
+      - 嶋正利とIntel 4004: cpu-history-4004.md
+      - 8080・Z80とマイコン時代: cpu-history-8080-z80.md
+      - 8086・IBM PCとx86: cpu-history-x86.md
+      - 日本の半導体産業とその後: cpu-history-japan-semiconductor.md
   - Bearworks Hub: https://bearworks.uk/
 
 # 外部記事の写しなど、手元の資料置き場。公開しない
