@@ -67,6 +67,14 @@ nav:
       - 8080・Z80とマイコン時代: cpu-history-8080-z80.md
       - 8086・IBM PCとx86: cpu-history-x86.md
       - 日本の半導体産業とその後: cpu-history-japan-semiconductor.md
+      - LLMの技術史（連載目次）: llm-history-series.md
+      - Transformer以前の自然言語処理: llm-history-before-transformer.md
+      - GoogleのTransformer誕生: llm-history-transformer.md
+      - BERTとGPTへの分岐: llm-history-bert-gpt.md
+      - GPT-3とモデルの大規模化: llm-history-scaling.md
+      - ChatGPTと対話型AI: llm-history-chatgpt.md
+      - Llama・Qwenなどの公開モデル: llm-history-open-models.md
+      - 推論モデルとAIエージェント: llm-history-reasoning-agents.md
   - Bearworks Hub: https://bearworks.uk/
 
 # 外部記事の写しなど、手元の資料置き場。公開しない
