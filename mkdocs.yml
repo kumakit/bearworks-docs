@@ -1,125 +1,146 @@
-site_name: Data Science Docs
+site_name: Bearworks Docs
+site_url: https://docs.bearworks.uk/
+site_description: 統計・データサイエンスの実践メモと、全11連載のコンピュータ技術史をまとめたナレッジベース
 
 nav:
   - ホーム: index.md
-  - 統計学:
-      - 統計検定2級・学習まとめ: statistics_l2.md
-      - 積分って、いつ使うの？: integrals-in-everyday-life.md
-      - 記述統計:
+  - 統計・分析:
+      - statistics/index.md
+      - 統計学の基礎:
+          - 統計検定2級・学習まとめ: statistics_l2.md
+          - 積分って、いつ使うの？: integrals-in-everyday-life.md
           - 1変数記述統計: univariate-descriptive-statistics.md
           - 2変数記述統計: bivariate-descriptive-statistics.md
-      - 分析の落とし穴:
+      - 分析の落とし穴・実務応用:
           - 切断効果: truncation-effect.md
           - シンプソンのパラドックス: simpsons-paradox.md
           - F値・p値・効果量の落とし穴: anova-significance-effect-size-pitfall.md
+          - 独立と排反（問い合わせ・障害分析）: independence-mutual-exclusivity-in-operations.md
   - データサイエンス:
-      - 統計検定DS発展・勉強メモ: ds_dev.md
-      - 機械学習:
+      - data-science/index.md
+      - 試験対策・体系メモ:
+          - 統計検定DS発展・勉強メモ: ds_dev.md
+      - 機械学習・モデル評価:
           - Kaggleから学ぶランダムフォレスト: random-forest-from-kaggle.md
           - 多項ロジスティック回帰を可視化する: multinomial-logistic-regression-from-kaggle.md
           - 機械学習はどこで間違えるのか？: machine-learning-error-analysis.md
           - AIが迷う予測だけ人が確認する: uncertain-predictions-human-review.md
+      - 画像認識・CNN:
           - CNNはどう画像を読む？（図解）: cnn-digit-visual-guide.md
           - CNNの学習済みフィルターを可視化する: cnn-learned-filters-feature-maps.md
-  - 実務への応用:
-      - 独立と排反（問い合わせ・障害分析）: independence-mutual-exclusivity-in-operations.md
-  - 技術史:
-      - IBMメインフレームの技術史（連載目次）: ibm-mainframe-series.md
-      - 売れ筋を自ら時代遅れにしたIBM（System/360）: ibm-system-360.md
-      - 【コミック】売れ筋を自ら時代遅れにしたIBM: ibm-system-360-comic.md
-      - 新型機に、旧型機のふりをさせたIBM（IBM 1401）: ibm-1401-emulation.md
-      - 【コミック】新型機に、旧型機のふりをさせたIBM: ibm-1401-comic.md
-      - 本命の機能を、後回しにしたIBM（System/370）: ibm-system-370.md
-      - 【コミック】本命の機能を、後回しにしたIBM: ibm-system-370-comic.md
-      - IBM VM/370と仮想マシン: ibm-vm-370.md
-      - MVSのアドレス空間: ibm-mvs.md
-      - 24ビットから64ビットへの拡張: ibm-addressing-modes.md
-      - LPARとz/VMの二層の仮想化: ibm-lpar-zvm.md
-      - Parallel Sysplexとデータ共有: ibm-parallel-sysplex.md
-      - Linux on IBM Z: ibm-linux-on-z.md
-      - COBOL業務とWeb API: ibm-zos-connect.md
-      - CICSと端末からの注文処理: cics-terminal-orders.md
-      - System RとDb2のデータ処理: system-r-db2.md
-      - Db2のロックとコミット: db2-order-locks.md
-      - ARIESとデータベースの障害復旧: aries-recovery.md
-      - 再送と二重登録を防ぐ技術: order-retry-idempotency.md
-      - 分散トランザクションと二相コミット: distributed-two-phase-commit.md
-      - IBM MQとメッセージキュー: ibm-mq-messaging.md
-      - 非同期連携と結果整合性: eventual-consistency.md
-      - メインフレームからクラウドへ: mainframe-to-cloud.md
-      - 日本のメインフレーム技術史（連載目次）: japan-mainframe-series.md
-      - 国産大型コンピュータFONTAC: japan-mainframe-fontac.md
-      - 富士通・日立とIBM互換Mシリーズ: japan-mainframe-m-series.md
-      - 富士通とアムダール: japan-mainframe-amdahl.md
-      - NECのACOS: japan-mainframe-acos.md
-      - 日本の基幹システムの黄金期: japan-mainframe-golden-age.md
-      - オープン化とダウンサイジング: japan-mainframe-downsizing.md
-      - 日本勢のその後とAI時代の刷新: japan-mainframe-modernization.md
-      - データベース技術史（連載目次）: db-history-series.md
-      - 関係データベースの誕生: db-history-relational-model.md
-      - System R・SQLとDb2: db-history-system-r-db2.md
-      - OracleとSQL Server: db-history-oracle-sql-server.md
-      - PostgreSQLと拡張性: db-history-postgresql.md
-      - MySQLとWebサービス: db-history-mysql.md
-      - クラウドDBと分散SQL: db-history-cloud-database.md
-      - DremelからBigQueryへ: db-history-bigquery.md
-      - 電卓からCPUへ（連載目次）: cpu-history-series.md
-      - シャープ・カシオの電卓競争: cpu-history-calculator.md
-      - ビジコンとIntel: cpu-history-busicom.md
-      - 嶋正利とIntel 4004: cpu-history-4004.md
-      - 8080・Z80とマイコン時代: cpu-history-8080-z80.md
-      - 8086・IBM PCとx86: cpu-history-x86.md
-      - 日本の半導体産業とその後: cpu-history-japan-semiconductor.md
-      - LLMの技術史（連載目次）: llm-history-series.md
-      - Transformer以前の自然言語処理: llm-history-before-transformer.md
-      - GoogleのTransformer誕生: llm-history-transformer.md
-      - BERTとGPTへの分岐: llm-history-bert-gpt.md
-      - GPT-3とモデルの大規模化: llm-history-scaling.md
-      - ChatGPTと対話型AI: llm-history-chatgpt.md
-      - Llama・Qwenなどの公開モデル: llm-history-open-models.md
-      - 推論モデルとAIエージェント: llm-history-reasoning-agents.md
-      - PayPalとシリコンバレー（連載目次）: paypal-history-series.md
-      - X.comとConfinityの競争・合併: paypal-history-confinity-xcom.md
-      - PayPalの成長とeBayの買収: paypal-history-ebay.md
-      - Peter ThielとPalantir・投資活動: paypal-history-thiel-palantir.md
-      - YouTube・LinkedInを生んだ人材: paypal-history-youtube-linkedin.md
-      - 人材と資本が次の企業を生む仕組み: paypal-history-network.md
-      - IBMのAI・データ分析史（連載目次）: ibm-ai-history-series.md
-      - Deep Blue以前のゲームAI: ibm-ai-history-early-games.md
-      - Deep Blueとチェス: ibm-ai-history-deep-blue.md
-      - 大規模並列計算とデータマイニング: ibm-ai-history-data-mining.md
-      - CognosとSPSS: ibm-ai-history-cognos-spss.md
-      - WatsonとDeepQA: ibm-ai-history-watson.md
-      - watsonxと量子コンピュータ: ibm-ai-history-watsonx-quantum.md
-      - PCメーカー盛衰史（連載目次）: pc-history-series.md
-      - IBM PCと互換機: pc-history-ibm-pc.md
-      - CompaqとDell: pc-history-compaq-dell.md
-      - Wintelの時代: pc-history-wintel.md
-      - 日本のノートPCとThinkPad: pc-history-japan-notebooks.md
-      - IBMのPC事業とLenovo: pc-history-ibm-lenovo.md
-      - 日本のPCメーカー再編: pc-history-japan-reorganization.md
-      - 現在のPC市場: pc-history-market-today.md
-      - UNIXからLinuxへ（連載目次）: unix-history-series.md
-      - MulticsとUNIXの誕生: unix-history-birth.md
-      - C言語とUNIXの設計思想: unix-history-portability.md
-      - BSDと商用UNIX、DEC・SGIの活躍: unix-history-bsd-commercial.md
-      - GNUとフリーソフトウェア運動: unix-history-gnu.md
-      - Linuxカーネルの誕生: unix-history-linux-kernel.md
-      - Debian・Red Hat・Ubuntu: unix-history-distributions.md
-      - Android・クラウド・コンテナ: unix-history-cloud.md
-      - AppleのOS再生史（連載目次）: apple-os-history-series.md
-      - 初代MacintoshとClassic Mac OS: apple-os-history-classic.md
-      - 次期OS開発Coplandの行き詰まり: apple-os-history-copland.md
-      - BeOS vs NeXTSTEP: apple-os-history-be-next.md
-      - Mach・BSDとMac OS Xの誕生: apple-os-history-osx.md
-      - iPhone・iPadへの継承: apple-os-history-mobile.md
-      - AppleとWindows NTの比較: apple-os-history-nt-comparison.md
-      - 日本のTRON技術史（連載目次）: tron-history-series.md
-      - 坂村健とTRONプロジェクト: tron-history-project.md
-      - BTRONと国産PC向けOSの挑戦: tron-history-btron.md
-      - ITRONと組み込み機器: tron-history-itron.md
-      - T-Kernel・IoT・国際標準: tron-history-tkernel.md
-  - Bearworks Hub: https://bearworks.uk/
+  - コンピュータ技術史:
+      - tech-history/index.md
+      - メインフレーム・データベース:
+          - IBMメインフレームの技術史:
+              - 連載目次: ibm-mainframe-series.md
+              - 売れ筋を自ら時代遅れにしたIBM（System/360）: ibm-system-360.md
+              - 【コミック】売れ筋を自ら時代遅れにしたIBM: ibm-system-360-comic.md
+              - 新型機に、旧型機のふりをさせたIBM（IBM 1401）: ibm-1401-emulation.md
+              - 【コミック】新型機に、旧型機のふりをさせたIBM: ibm-1401-comic.md
+              - 本命の機能を、後回しにしたIBM（System/370）: ibm-system-370.md
+              - 【コミック】本命の機能を、後回しにしたIBM: ibm-system-370-comic.md
+              - IBM VM/370と仮想マシン: ibm-vm-370.md
+              - MVSのアドレス空間: ibm-mvs.md
+              - 24ビットから64ビットへの拡張: ibm-addressing-modes.md
+              - LPARとz/VMの二層の仮想化: ibm-lpar-zvm.md
+              - Parallel Sysplexとデータ共有: ibm-parallel-sysplex.md
+              - Linux on IBM Z: ibm-linux-on-z.md
+              - COBOL業務とWeb API: ibm-zos-connect.md
+              - CICSと端末からの注文処理: cics-terminal-orders.md
+              - System RとDb2のデータ処理: system-r-db2.md
+              - Db2のロックとコミット: db2-order-locks.md
+              - ARIESとデータベースの障害復旧: aries-recovery.md
+              - 再送と二重登録を防ぐ技術: order-retry-idempotency.md
+              - 分散トランザクションと二相コミット: distributed-two-phase-commit.md
+              - IBM MQとメッセージキュー: ibm-mq-messaging.md
+              - 非同期連携と結果整合性: eventual-consistency.md
+              - メインフレームからクラウドへ: mainframe-to-cloud.md
+          - 日本のメインフレーム技術史:
+              - 連載目次: japan-mainframe-series.md
+              - 国産大型コンピュータFONTAC: japan-mainframe-fontac.md
+              - 富士通・日立とIBM互換Mシリーズ: japan-mainframe-m-series.md
+              - 富士通とアムダール: japan-mainframe-amdahl.md
+              - NECのACOS: japan-mainframe-acos.md
+              - 日本の基幹システムの黄金期: japan-mainframe-golden-age.md
+              - オープン化とダウンサイジング: japan-mainframe-downsizing.md
+              - 日本勢のその後とAI時代の刷新: japan-mainframe-modernization.md
+          - データベース技術史:
+              - 連載目次: db-history-series.md
+              - 関係データベースの誕生: db-history-relational-model.md
+              - System R・SQLとDb2: db-history-system-r-db2.md
+              - OracleとSQL Server: db-history-oracle-sql-server.md
+              - PostgreSQLと拡張性: db-history-postgresql.md
+              - MySQLとWebサービス: db-history-mysql.md
+              - クラウドDBと分散SQL: db-history-cloud-database.md
+              - DremelからBigQueryへ: db-history-bigquery.md
+      - 半導体・PC:
+          - 電卓からCPUへ:
+              - 連載目次: cpu-history-series.md
+              - シャープ・カシオの電卓競争: cpu-history-calculator.md
+              - ビジコンとIntel: cpu-history-busicom.md
+              - 嶋正利とIntel 4004: cpu-history-4004.md
+              - 8080・Z80とマイコン時代: cpu-history-8080-z80.md
+              - 8086・IBM PCとx86: cpu-history-x86.md
+              - 日本の半導体産業とその後: cpu-history-japan-semiconductor.md
+          - PCメーカー盛衰史:
+              - 連載目次: pc-history-series.md
+              - IBM PCと互換機: pc-history-ibm-pc.md
+              - CompaqとDell: pc-history-compaq-dell.md
+              - Wintelの時代: pc-history-wintel.md
+              - 日本のノートPCとThinkPad: pc-history-japan-notebooks.md
+              - IBMのPC事業とLenovo: pc-history-ibm-lenovo.md
+              - 日本のPCメーカー再編: pc-history-japan-reorganization.md
+              - 現在のPC市場: pc-history-market-today.md
+      - OS:
+          - UNIXからLinuxへ:
+              - 連載目次: unix-history-series.md
+              - MulticsとUNIXの誕生: unix-history-birth.md
+              - C言語とUNIXの設計思想: unix-history-portability.md
+              - BSDと商用UNIX、DEC・SGIの活躍: unix-history-bsd-commercial.md
+              - GNUとフリーソフトウェア運動: unix-history-gnu.md
+              - Linuxカーネルの誕生: unix-history-linux-kernel.md
+              - Debian・Red Hat・Ubuntu: unix-history-distributions.md
+              - Android・クラウド・コンテナ: unix-history-cloud.md
+          - AppleのOS再生史:
+              - 連載目次: apple-os-history-series.md
+              - 初代MacintoshとClassic Mac OS: apple-os-history-classic.md
+              - 次期OS開発Coplandの行き詰まり: apple-os-history-copland.md
+              - BeOS vs NeXTSTEP: apple-os-history-be-next.md
+              - Mach・BSDとMac OS Xの誕生: apple-os-history-osx.md
+              - iPhone・iPadへの継承: apple-os-history-mobile.md
+              - AppleとWindows NTの比較: apple-os-history-nt-comparison.md
+          - 日本のTRON技術史:
+              - 連載目次: tron-history-series.md
+              - 坂村健とTRONプロジェクト: tron-history-project.md
+              - BTRONと国産PC向けOSの挑戦: tron-history-btron.md
+              - ITRONと組み込み機器: tron-history-itron.md
+              - T-Kernel・IoT・国際標準: tron-history-tkernel.md
+      - AI・データ分析:
+          - IBMのAI・データ分析史:
+              - 連載目次: ibm-ai-history-series.md
+              - Deep Blue以前のゲームAI: ibm-ai-history-early-games.md
+              - Deep Blueとチェス: ibm-ai-history-deep-blue.md
+              - 大規模並列計算とデータマイニング: ibm-ai-history-data-mining.md
+              - CognosとSPSS: ibm-ai-history-cognos-spss.md
+              - WatsonとDeepQA: ibm-ai-history-watson.md
+              - watsonxと量子コンピュータ: ibm-ai-history-watsonx-quantum.md
+          - LLMの技術史:
+              - 連載目次: llm-history-series.md
+              - Transformer以前の自然言語処理: llm-history-before-transformer.md
+              - GoogleのTransformer誕生: llm-history-transformer.md
+              - BERTとGPTへの分岐: llm-history-bert-gpt.md
+              - GPT-3とモデルの大規模化: llm-history-scaling.md
+              - ChatGPTと対話型AI: llm-history-chatgpt.md
+              - Llama・Qwenなどの公開モデル: llm-history-open-models.md
+              - 推論モデルとAIエージェント: llm-history-reasoning-agents.md
+      - 産業・エコシステム史:
+          - PayPalとシリコンバレー:
+              - 連載目次: paypal-history-series.md
+              - X.comとConfinityの競争・合併: paypal-history-confinity-xcom.md
+              - PayPalの成長とeBayの買収: paypal-history-ebay.md
+              - Peter ThielとPalantir・投資活動: paypal-history-thiel-palantir.md
+              - YouTube・LinkedInを生んだ人材: paypal-history-youtube-linkedin.md
+              - 人材と資本が次の企業を生む仕組み: paypal-history-network.md
 
 # 外部記事の写しなど、手元の資料置き場。公開しない
 exclude_docs: |
@@ -131,37 +152,40 @@ theme:
   icon:
     logo: material/database
   language: 'ja'
-  font: 
+  font:
     text: Inter
     code: Fira Code
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.footer
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
   palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: white
-      accent: blue
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      primary: black
-      accent: blue
-  extra:
-    search:
-      language: 'jp'
+    scheme: slate
+    primary: custom
+    accent: custom
 
-extra:
-  homepage: https://bearworks.uk/
+plugins:
+  - search:
+      lang:
+        - ja
+        - en
 
 markdown_extensions:
   - admonition
   - pymdownx.details
   - pymdownx.tasklist:
       custom_checkbox: true
-      ##clickable_checkbox: true
   - def_list
   - pymdownx.arithmatex:
       generic: true
   - attr_list
   - md_in_html
-
   - pymdownx.highlight:
       anchor_linenums: true
       line_spans: __span
@@ -169,10 +193,10 @@ markdown_extensions:
   - pymdownx.inlinehilite
   - pymdownx.snippets
   - pymdownx.superfences
-  
+
 extra_javascript:
-  - javascripts/katex.js 
-  - https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.7/katex.min.js  
+  - javascripts/katex.js
+  - https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.7/katex.min.js
   - https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.7/contrib/auto-render.min.js
 
 extra_css:

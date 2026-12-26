@@ -1,37 +1,113 @@
-/* ベースカラーの変数定義（後日ここで一括変更可能） */
-:root {
-  --md-text-color: #333333;
-  --md-text-link-color: #555555;
-  --custom-border-radius: 12px;
-  --custom-bg-color: #f5f5f5;
+/* Bearworks Portal（bearworks.uk）に統一したベース配色・トークン定義 */
+:root,
+[data-md-color-scheme="slate"] {
+  --bw-bg: #141b27;
+  --bw-surface: #222b3a;
+  --bw-surface-deep: #0f1520;
+  --bw-shortcut-bg: #253a5a;
+  --bw-shortcut-fg: #b6d2ff;
+  --bw-fg: #f3f7ff;
+  --bw-muted: #b0c1d7;
+  --bw-line: rgba(243, 247, 255, 0.10);
+  --bw-card-border: rgba(182, 210, 255, 0.10);
+  --bw-accent: #8ab9ff;
+  --bw-accent-hover: #b6d2ff;
+
+  /* ポータルの5カテゴリ配色 */
+  --bw-amber-bg: #332d22;
+  --bw-amber-fg: #ffbf67;
+  --bw-rose-bg: #342532;
+  --bw-rose-fg: #f69dbc;
+  --bw-mint-bg: #192f29;
+  --bw-mint-fg: #70dab0;
+  --bw-sky-bg: #1d3049;
+  --bw-sky-fg: #8ab9ff;
+  --bw-lavender-bg: #29283c;
+  --bw-lavender-fg: #c5b1ff;
+
+  --custom-border-radius: 14px;
+
+  /* Material for MkDocs 標準CSS変数の上書き */
+  --md-text-font: "Inter", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "BIZ UDPGothic", "Noto Sans JP", "Meiryo", sans-serif;
+  --md-code-font: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --md-default-bg-color: var(--bw-bg);
+  --md-default-bg-color--light: rgba(20, 27, 39, 0.72);
+  --md-default-bg-color--lighter: rgba(20, 27, 39, 0.45);
+  --md-default-bg-color--lightest: rgba(20, 27, 39, 0.12);
+
+  --md-default-fg-color: var(--bw-fg);
+  --md-default-fg-color--light: var(--bw-muted);
+  --md-default-fg-color--lighter: rgba(176, 193, 215, 0.74);
+  --md-default-fg-color--lightest: var(--bw-line);
+
+  --md-primary-fg-color: var(--bw-bg);
+  --md-primary-fg-color--light: var(--bw-surface);
+  --md-primary-fg-color--dark: var(--bw-surface-deep);
+  --md-primary-bg-color: var(--bw-fg);
+  --md-primary-bg-color--light: var(--bw-muted);
+
+  --md-accent-fg-color: var(--bw-accent);
+  --md-accent-fg-color--transparent: rgba(138, 185, 255, 0.14);
+  --md-accent-bg-color: var(--bw-bg);
+
+  --md-typeset-color: var(--bw-fg);
+  --md-typeset-a-color: var(--bw-accent);
+  --md-typeset-table-color: var(--bw-line);
+  --md-typeset-table-color--light: rgba(243, 247, 255, 0.04);
+
+  --md-code-bg-color: var(--bw-surface-deep);
+  --md-code-fg-color: var(--bw-fg);
+  --md-code-hl-color: rgba(138, 185, 255, 0.14);
+  --md-code-hl-keyword-color: var(--bw-lavender-fg);
+  --md-code-hl-function-color: var(--bw-sky-fg);
+  --md-code-hl-string-color: var(--bw-mint-fg);
+  --md-code-hl-number-color: var(--bw-amber-fg);
+  --md-code-hl-operator-color: var(--bw-rose-fg);
+  --md-code-hl-punctuation-color: var(--bw-muted);
+  --md-code-hl-comment-color: #8da2be;
+  --md-code-hl-name-color: var(--bw-fg);
+  --md-code-hl-constant-color: var(--bw-amber-fg);
+  --md-code-hl-special-color: var(--bw-rose-fg);
+
+  --md-admonition-bg-color: var(--bw-sky-bg);
+  --md-admonition-fg-color: var(--bw-fg);
+
+  --md-footer-bg-color: var(--bw-surface-deep);
+  --md-footer-bg-color--dark: #0c111a;
+  --md-footer-fg-color: var(--bw-fg);
+  --md-footer-fg-color--light: var(--bw-muted);
+  --md-footer-fg-color--lighter: rgba(176, 193, 215, 0.65);
+
+  --md-shadow-z1: 0 4px 16px rgba(6, 12, 24, 0.28);
+  --md-shadow-z2: 0 8px 24px rgba(6, 12, 24, 0.36);
 }
 
-/* ヘッダーの影を消してフラットにする */
-.md-header {
-  box-shadow: none;
-  border-bottom: 1px solid #eeeeee;
+/* 記事内のリンク hover とフォーカスリング */
+.md-typeset a:hover {
+  color: var(--bw-accent-hover);
 }
 
-/* 検索ボックスの角を丸くする */
-.md-search__input {
-  border-radius: 20px;
-  background-color: var(--custom-bg-color);
+:focus-visible {
+  outline: 2px solid var(--bw-accent);
+  outline-offset: 2px;
 }
 
-/* Admonition（NoteやWarningなど）をカード風にする */
+/* Admonition（Note / Tip / Warning 等）をポータル配色に調和させる */
 .md-typeset .admonition,
 .md-typeset details {
   border-radius: var(--custom-border-radius);
-  border: 1px solid #e0e0e0;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
-  background-color: #ffffff;
-  color: #374151; /* 濃いグレー */
+  border: 1px solid rgba(138, 185, 255, 0.20);
+  border-left-width: 4px;
+  background-color: var(--bw-sky-bg);
+  color: var(--bw-fg);
+  box-shadow: 0 4px 16px rgba(6, 12, 24, 0.22);
 }
 
-/* Admonition内の見出し・テキスト・リストの視認性向上（濃いグレー） */
 .md-typeset .admonition-title,
 .md-typeset summary {
-  color: #1f2937 !important; /* はっきり読める濃いグレー */
+  background-color: rgba(37, 58, 90, 0.72);
+  color: var(--bw-fg);
   font-weight: 700;
 }
 
@@ -39,25 +115,38 @@
 .md-typeset .admonition li,
 .md-typeset details p,
 .md-typeset details li {
-  color: #374151; /* 濃いグレー (Slate 700) */
+  color: var(--bw-muted);
+}
+
+.md-typeset .admonition strong,
+.md-typeset details strong {
+  color: var(--bw-fg);
 }
 
 .md-typeset .admonition a,
 .md-typeset details a {
-  color: #2563eb; /* リンク青 */
+  color: var(--bw-accent);
   font-weight: 600;
 }
 
 .md-typeset .admonition a:hover,
 .md-typeset details a:hover {
-  color: #1d4ed8;
+  color: var(--bw-accent-hover);
   text-decoration: underline;
 }
 
-/* コードブロックの角を丸くする */
+/* コードブロック */
 .md-typeset pre > code {
   border-radius: var(--custom-border-radius);
-  background-color: #f8f9fa;
+  border: 1px solid var(--bw-line);
+  background-color: var(--md-code-bg-color);
+  color: var(--md-code-fg-color);
+}
+
+.md-typeset code:not(pre code) {
+  background-color: rgba(37, 58, 90, 0.48);
+  color: var(--bw-shortcut-fg);
+  border-radius: 6px;
 }
 
 /* 概念図の文字色と背景色をテーマに合わせる */
@@ -68,7 +157,7 @@
 
 /* ダークモードの解説用SQLでは数値のコントラストを高める */
 [data-md-color-scheme="slate"] .md-typeset .technical-diagram.language-sql {
-  --md-code-hl-number-color: #f39a8e;
+  --md-code-hl-number-color: var(--bw-amber-fg);
 }
 
 /* 2つの経路と共通の構成を並べて示す概念図 */
@@ -84,6 +173,7 @@
 .md-typeset .system-diagram :is(.system-diagram__column, .system-diagram__row) {
   padding: 0.5rem 0.4rem;
   border-radius: var(--custom-border-radius);
+  border: 1px solid var(--bw-line);
   color: var(--md-code-fg-color);
   background-color: var(--md-code-bg-color);
 }
@@ -94,5 +184,6 @@
 
 .md-typeset .system-diagram figcaption {
   margin: 0.35rem 0 0;
+  color: var(--bw-muted);
   text-align: start;
 }
