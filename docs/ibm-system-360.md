@@ -66,28 +66,31 @@ System/360の登場以前、IBMの成長を支えていた代表作の一つが�
 
 System/360で共通にしたのは、命令の意味やデータの表し方など、プログラムから見える取り決めです。それを実現する回路や制御の方式は機種ごとに異なり、処理速度にも差がありました。それでも、必要な機能や装置が揃えば、同じプログラムを書き換えずに別の機種で実行できます[2][3]。考え方そのものには先行例がありましたが、性能差が約50倍もある商用機の系列全体に適用した点に、この計画の新しさがありました[1][2]。
 
-``` { .text .system-360-diagram }
-互換性のない機種の場合
-
-  プログラムA     プログラムB
-       ↓               ↓
-     機種A           機種B
-
-
-System/360の考え方
-
-       同じ機械語プログラム
-               ↓
-  共通の取り決め（アーキテクチャ）
-     ───────────────────
-      ↓        ↓        ↓
-    小型機    中型機    大型機
-   （内部の回路は機種ごとに違う）
-
-  ※ メモリや機能、装置などの条件あり
-```
-
-*図1：互換性のない機種と、共通の取り決めを持つ系列の比較。[2][3]を基に筆者作成。*
+<figure class="history-figure">
+<div class="hf-panel hf-panel--old">
+<p class="hf-title">互換性のない機種の場合</p>
+<div class="hf-cols hf-cols--2">
+<div class="hf-item"><div class="hf-cards"><img src="../images/system-360-figures/cards.webp" width="525" height="280" alt="" loading="lazy"></div><p class="hf-label">プログラムA</p><div class="hf-arrow" aria-hidden="true"></div><div class="hf-machine"><img src="../images/system-360-figures/older-a.webp" width="436" height="392" alt="" loading="lazy"></div><p class="hf-label">機種A</p></div>
+<div class="hf-item"><div class="hf-cards"><img src="../images/system-360-figures/cards.webp" width="525" height="280" alt="" loading="lazy"></div><p class="hf-label">プログラムB</p><div class="hf-arrow" aria-hidden="true"></div><div class="hf-machine"><img src="../images/system-360-figures/older-b.webp" width="260" height="466" alt="" loading="lazy"></div><p class="hf-label">機種B</p></div>
+</div>
+<p class="hf-point">機種が違うと、同じプログラムを<wbr>そのままでは動かせない</p>
+</div>
+<div class="hf-panel hf-panel--new">
+<p class="hf-title">System/360の考え方</p>
+<div class="hf-item"><div class="hf-cards"><img src="../images/system-360-figures/cards.webp" width="525" height="280" alt="" loading="lazy"></div><p class="hf-label">同じ機械語プログラム</p><div class="hf-arrow" aria-hidden="true"></div></div>
+<div class="hf-frame">
+<div class="hf-band"><strong>共通の取り決め<wbr>（アーキテクチャ）</strong><span>命令の意味、データの表し方など</span></div>
+<div class="hf-family">
+<div class="hf-item"><img src="../images/system-360-figures/s360-small.webp" width="172" height="261" alt="" loading="lazy"><p class="hf-label">小型機</p></div>
+<div class="hf-item"><img src="../images/system-360-figures/s360-medium.webp" width="320" height="281" alt="" loading="lazy"><p class="hf-label">中型機</p></div>
+<div class="hf-item"><img src="../images/system-360-figures/s360-large.webp" width="590" height="367" alt="" loading="lazy"><p class="hf-label">大型機</p></div>
+</div>
+<p class="hf-point">内部の回路や処理速度は、<wbr>機種ごとに違う</p>
+</div>
+<p class="hf-note">※ 必要なメモリ・機能・装置が<wbr>そろい、<wbr>機種固有の処理時間に頼らない場合</p>
+</div>
+<figcaption>図1：互換性のない機種と、共通の取り決めを持つ系列の比較。[2][3]を基に筆者作成。機械とカードの絵はAIで生成したイメージで、実物の再現ではない。</figcaption>
+</figure>
 
 この設計によって、顧客は小さな機種から使い始め、業務が増えたら、それまでのプログラムを使い続けながら上位機種へ移れるようになりました[1][2]。では、共通の取り決めさえあれば、本当にどんなプログラムでもそのまま動いたのでしょうか。
 
@@ -111,24 +114,27 @@ System/360の考え方
   <figcaption>1401のプログラムにも対応したModel 40の操作パネル。写真：Bubba73（Jud McCranie）（<a href="https://commons.wikimedia.org/wiki/File:IBM_360_model_40_close_-2.jpg">Wikimedia Commons</a>、<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>、縮小して掲載）</figcaption>
 </figure>
 
-``` { .text .system-360-diagram }
-① System/360の系列内で移る
-
-  System/360のプログラム
-       ↓ 共通の取り決め
-  別のSystem/360で実行
-       ※ メモリや装置などの条件あり
-
-
-② 旧機種のIBM 1401から移る
-
-  1401のプログラム
-       ↓ エミュレーション機能
-  Model 30・40で実行
-       ※ 対応する範囲に限りあり
-```
-
-*図2：系列内の互換性と、旧機種からの移行は別の仕組み。[3]を基に筆者作成。*
+<figure class="history-figure history-figure--pair">
+<div class="hf-panel hf-panel--new">
+<p class="hf-title">System/360の<wbr>系列内で移る</p>
+<div class="hf-item"><div class="hf-from"><img src="../images/system-360-figures/s360-small.webp" width="172" height="261" alt="" loading="lazy"><img src="../images/system-360-figures/cards.webp" width="525" height="280" alt="" loading="lazy"></div><p class="hf-label">System/360の<wbr>機械語プログラム</p><div class="hf-arrow" aria-hidden="true"></div></div>
+<div class="hf-frame">
+<div class="hf-band"><strong>共通の取り決め</strong><span>同じ命令をそのまま実行</span></div>
+<div class="hf-item"><div class="hf-machine"><img src="../images/system-360-figures/s360-medium.webp" width="320" height="281" alt="" loading="lazy"></div><p class="hf-label">別のSystem/360</p></div>
+</div>
+<p class="hf-note">※ 必要なメモリ・機能・装置が<wbr>そろい、<wbr>機種固有の処理時間に頼らない場合</p>
+</div>
+<div class="hf-panel hf-panel--emu">
+<p class="hf-title">旧機種の<wbr>IBM&nbsp;1401から移る</p>
+<div class="hf-item"><div class="hf-from"><img src="../images/system-360-figures/older-a.webp" width="436" height="392" alt="" loading="lazy"><img src="../images/system-360-figures/cards.webp" width="525" height="280" alt="" loading="lazy"></div><p class="hf-label">1401の<wbr>機械語プログラム</p><div class="hf-arrow" aria-hidden="true"></div></div>
+<div class="hf-frame">
+<div class="hf-band"><strong>エミュレーション機能</strong><span>1401の命令の動作を再現</span></div>
+<div class="hf-item"><div class="hf-machine"><img src="../images/system-360-figures/s360-small.webp" width="172" height="261" alt="" loading="lazy"></div><p class="hf-label">Model&nbsp;30・40</p></div>
+</div>
+<p class="hf-note">※ 対応機能を備えた構成で、<wbr>条件を満たすプログラムが対象</p>
+</div>
+<figcaption>図2：系列内の互換性と、旧機種からの移行は別の仕組み。[3][6][11]を基に筆者作成。機械とカードの絵はAIで生成したイメージで、実物の再現ではない。</figcaption>
+</figure>
 
 1401という機械は置き換えても、その上で動いていた顧客のプログラムは残す。系列内の共通の取り決めとは別に、もう一つの工夫が必要だったのです。1401のプログラムを新しい機械の上でどう動かしたのか、その仕組みについては[IBM 1401とエミュレーション](ibm-1401-emulation.md)で詳しく取り上げています。
 

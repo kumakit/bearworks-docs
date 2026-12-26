@@ -151,3 +151,213 @@
     margin-left: calc(50% - 50vw);
   }
 }
+
+/* 技術史の記事の図解：絵は画像、文字はHTMLで組む。配色はダークモードでも変えない */
+.md-typeset .history-figure {
+  width: 100%;
+  max-width: 100%;
+  margin: 1.8em 0;
+  display: grid;
+  gap: 0.8rem;
+  color: #1e293b;
+  text-align: center;
+}
+
+.md-typeset .history-figure p {
+  margin: 0;
+}
+
+.md-typeset .history-figure img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.history-figure .hf-panel {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  --hf-main: #1e4fa3;
+  display: flex;
+  flex-direction: column;
+  padding: 0.9rem 0.8rem;
+  border: 1px solid #cfdcf0;
+  border-radius: 14px;
+  background: linear-gradient(#f7faff, #e9f1fd);
+}
+
+.history-figure .hf-panel--old {
+  --hf-main: #64748b;
+  border-color: #dcdfe4;
+  background: linear-gradient(#fafafa, #f0f1f3);
+}
+
+.history-figure .hf-panel--emu {
+  --hf-main: #b4540a;
+  border-color: #f0d9bf;
+  background: linear-gradient(#fffbf5, #fdf0e0);
+}
+
+.md-typeset .history-figure .hf-title {
+  margin-bottom: 0.8rem;
+  color: var(--hf-main);
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.history-figure .hf-cols {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.history-figure .hf-cols--2 {
+  grid-template-columns: 1fr 1fr;
+}
+
+.history-figure .hf-frame {
+  overflow: hidden;
+  padding-bottom: 0.8rem;
+  border: 2px solid var(--hf-main);
+  border-radius: 12px;
+  background: #fff;
+}
+
+/* 3台の幅は元の絵と同じ比率にし、縮尺をそろえる */
+.history-figure .hf-family {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-evenly;
+  max-width: 24rem;
+  margin: 0.9rem auto 0;
+}
+
+.history-figure .hf-family .hf-item:nth-child(1) {
+  width: 15%;
+}
+
+.history-figure .hf-family .hf-item:nth-child(2) {
+  width: 27.9%;
+}
+
+.history-figure .hf-family .hf-item:nth-child(3) {
+  width: 51.5%;
+}
+
+.md-typeset .history-figure .hf-family .hf-label {
+  white-space: nowrap;
+}
+
+.history-figure .hf-frame .hf-machine {
+  margin-top: 0.8rem;
+}
+
+.history-figure .hf-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.history-figure .hf-cards {
+  display: flex;
+  height: 3.2rem;
+}
+
+.history-figure .hf-machine {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 6.5rem;
+}
+
+.history-figure .hf-from {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 0.8rem;
+  height: 5rem;
+}
+
+.md-typeset .history-figure .hf-from img:last-child {
+  max-height: 55%;
+}
+
+.md-typeset .history-figure .hf-label {
+  margin-top: 0.35rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.history-figure .hf-arrow {
+  position: relative;
+  width: 4px;
+  height: 1.1rem;
+  margin: 0.4rem 0 0.7rem;
+  background: var(--hf-main);
+}
+
+.history-figure .hf-arrow::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  border: 7px solid transparent;
+  border-top: 9px solid var(--hf-main);
+  border-bottom: 0;
+  transform: translateX(-50%);
+}
+
+.history-figure .hf-band {
+  padding: 0.55rem 0.6rem;
+  background: var(--hf-main);
+  color: #fff;
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+.history-figure .hf-band span {
+  display: block;
+  font-size: 0.66rem;
+}
+
+.md-typeset .history-figure .hf-point {
+  margin-top: 0.8rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.md-typeset .history-figure .hf-note {
+  margin-top: 0.7rem;
+  color: #475569;
+  font-size: 0.66rem;
+  line-height: 1.5;
+}
+
+.md-typeset .history-figure figcaption {
+  max-width: none;
+  margin: 0;
+  color: var(--md-default-fg-color);
+}
+
+@media screen and (min-width: 45em) {
+  .md-typeset .history-figure--pair {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .history-figure--pair figcaption {
+    grid-column: 1 / -1;
+  }
+}
+
+@media screen and (max-width: 44.984375em) {
+  .history-figure .hf-family {
+    padding-inline: 0.35rem;
+  }
+
+  .md-typeset .history-figure .hf-family .hf-label {
+    font-size: 0.6rem;
+  }
+}
