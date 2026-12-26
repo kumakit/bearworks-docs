@@ -1,3 +1,7 @@
+---
+title: AppleのOS再生史（連載目次）
+---
+
 # AppleのOS再生史 ── BeOS、NeXT、そしてWindows NTとの比較
 
 Macintoshが普及する一方、Appleは次世代のOSへの移行という難題に直面しました。一から作るか、別の基盤を取り込むか。NeXTの技術を選んだAppleと、ほぼ同じ時期に従来のWindowsからNT系へ移行したMicrosoftの戦略を比較します。

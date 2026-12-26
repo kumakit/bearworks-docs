@@ -1,3 +1,7 @@
+---
+title: IBMのAI・データ分析史（連載目次）
+---
+
 # IBMのAI・データ分析史 ── Deep Blueからwatsonx、量子コンピュータへ
 
 [IBMメインフレームの技術史](ibm-mainframe-series.md)や[データベース技術史](db-history-series.md)では、企業の情報システムを支える技術を見てきました。

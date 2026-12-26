@@ -1,3 +1,7 @@
+---
+title: LLMの技術史（連載目次）
+---
+
 # LLMの技術史 ── GoogleのTransformerからAIエージェントへ
 
 現在の大規模言語モデル（Large Language Model、LLM）は、突然登場した技術ではありません。コンピュータで言葉を扱う研究が積み重なり、2017年のTransformerを転機として、さまざまな研究機関や企業によって発展してきました。

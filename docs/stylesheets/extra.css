@@ -997,6 +997,13 @@ body {
     width: 100vw;
     margin-left: calc(50% - 50vw);
   }
+
+  /* コミックは画面幅いっぱいに置くため、記事の外枠が隙間からのぞかないようにする */
+  .md-content__inner:has(.comic) {
+    background-color: transparent;
+    border-color: transparent;
+    box-shadow: none;
+  }
 }
 
 /* 技術史の記事の図解：絵は画像、文字はHTMLで組む。配色はダークモードでも変えない */
