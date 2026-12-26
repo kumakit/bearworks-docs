@@ -25,7 +25,7 @@ nav:
       - 独立と排反（問い合わせ・障害分析）: independence-mutual-exclusivity-in-operations.md
   - 技術史:
       - IBMメインフレームの技術史（連載目次）: ibm-mainframe-series.md
-      - IBM System/360が変えた企業システム: ibm-system-360.md
+      - 売れ筋を自ら時代遅れにしたIBM（System/360）: ibm-system-360.md
       - IBM 1401とエミュレーション: ibm-1401-emulation.md
       - System/370は、何を引き継ぎ、何を変えたのか？: ibm-system-370.md
       - IBM VM/370と仮想マシン: ibm-vm-370.md
