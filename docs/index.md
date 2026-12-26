@@ -6,13 +6,23 @@
 
 ---
 
-## 技術史
+## 技術史 {#tech-history}
 
-IBM System/360の互換性から、仮想記憶・仮想マシン、既存のCOBOL業務をWeb APIで使う仕組みまでを、図と業務例でたどる全10回の連載です。
+メインフレームやデータベース、CPU、OS、PC、AI・LLM、シリコンバレーの産業史まで、全11連載（本編81回＋コミック版3本）の目次をまとめています。
 
-[IBMメインフレームの技術史の目次へ](ibm-mainframe-series.md)
+- [**IBMメインフレームの技術史（全19回・コミック版3本）**](ibm-mainframe-series.md): System/360の互換性、仮想記憶・仮想マシン、COBOLとWeb API連携（第1部・全10回）から、CICS・Db2・障害復旧・非同期連携・クラウドへの継承（第2部・全9回）まで。
+- [**日本のメインフレーム技術史（全7回）**](japan-mainframe-series.md): 国産大型機FONTAC、富士通・日立のIBM互換Mシリーズ、アムダール、NECのACOS、オープン化、AI時代の基幹システム刷新まで。
+- [**データベース技術史（全7回）**](db-history-series.md): 関係データモデルの誕生からSystem R・Db2、Oracle・SQL Server、PostgreSQL、MySQL、クラウドDB・分散SQL、BigQueryまで。
+- [**電卓からCPUへ（全6回）**](cpu-history-series.md): シャープ・カシオの電卓競争、ビジコンとIntel、嶋正利とIntel 4004、8080・Z80、x86とIBM PC、日本の半導体産業のその後まで。
+- [**LLMの技術史（全7回）**](llm-history-series.md): Transformer以前の自然言語処理からTransformer誕生、BERTとGPT、GPT-3、ChatGPT、Llama・Qwenなどの公開モデル、推論モデルとAIエージェントまで。
+- [**PayPalとシリコンバレー（全5回）**](paypal-history-series.md): X.comとConfinityの合併、PayPalの成長とeBay買収、Peter ThielとPalantir、YouTube・LinkedInを生んだ人材ネットワークの産業史。
+- [**IBMのAI・データ分析史（全6回）**](ibm-ai-history-series.md): 初期ゲームAIとDeep Blue、大規模並列計算・データマイニング、Cognos・SPSS、Watson、watsonxと量子コンピュータまで。
+- [**PCメーカー盛衰史（全7回）**](pc-history-series.md): IBM PCと互換機、Compaq・Dell、Wintel、日本のノートPCとThinkPad、Lenovoへの売却、日本のPC事業再編、現在のPC市場まで。
+- [**UNIXからLinuxへ（全7回）**](unix-history-series.md): MulticsとUNIXの誕生、C言語と設計思想、BSDと商用UNIX、GNU、Linuxカーネル、ディストリビューション、Android・クラウド・コンテナまで。
+- [**AppleのOS再生史（全6回）**](apple-os-history-series.md): 初代MacintoshとClassic Mac OS、Coplandの行き詰まり、BeOS vs NeXTSTEP、Mac OS X、iPhone・iPadへの継承、Windows NTとの比較まで。
+- [**日本のTRON技術史（全4回）**](tron-history-series.md): 坂村健とTRONプロジェクト、BTRONの挑戦、ITRONと組み込み機器、T-Kernel・IoT・国際標準まで。
 
-## 統計学
+## 統計学 {#statistics}
 
 統計検定の試験対策を中心に、基礎理論から分析現場での注意点までを整理しています。
 
@@ -29,7 +39,7 @@ IBM System/360の互換性から、仮想記憶・仮想マシン、既存のCOB
     - [**シンプソンのパラドックス（集計構成比による相関・割合の逆転）**](simpsons-paradox.md): 全体では負の相関なのにグループ別では正になるなど、交絡要因によって結論が逆転する現象の実例と解説。
     - [**有意差が出たのに効果は2%？ ― F値・p値・効果量を混同する分析の落とし穴**](anova-significance-effect-size-pitfall.md): 一元配置分散分析で有意差（p<0.05）が出ても効果量η²が2%にとどまる架空例をもとに、平方和の分解とF値・p値・効果量の違い、実務での判断軸を解説します。
 
-## データサイエンス
+## データサイエンス {#data-science}
 
 - [**統計検定 DS発展 勉強メモ**](ds_dev.md)
     - データサイエンス発展（DS発展）のシラバスに沿った学習ノート（AI利活用、数理基礎、Pythonプログラミング、データハンドリングなど）。
@@ -46,7 +56,7 @@ IBM System/360の互換性から、仮想記憶・仮想マシン、既存のCOB
 - [**CNNの学習済みフィルターと特徴マップを可視化する**](cnn-learned-filters-feature-maps.md)
     - 実際に小型CNNを学習し、フィルターの学習前後・数字の特徴マップ・反応しなかったチャネルを観察する。
 
-## 実務への応用
+## 実務への応用 {#practice}
 
 - [**独立と排反（問い合わせ・障害分析）**](independence-mutual-exclusivity-in-operations.md)
     - 問い合わせ件数の二重計上防止や、システム障害の共通原因リスク評価など、実務に役立つ考え方とチェックリスト。
