@@ -130,3 +130,24 @@
   60% { transform: rotate(0.0deg) }
   100% { transform: rotate(0.0deg) }
 }
+
+/* コミックのページ：スマートフォンでは画面の幅いっぱいに表示する */
+.md-typeset .comic {
+  text-align: center;
+}
+
+.md-typeset .comic p {
+  margin: 0 0 0.6rem;
+}
+
+.md-typeset .comic img {
+  width: 100%;
+  height: auto;
+}
+
+@media screen and (max-width: 44.984375em) {
+  .md-typeset .comic {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+  }
+}
