@@ -13,24 +13,25 @@
       {% set icon = config.theme.icon.menu or "material/menu" %}
       {% include ".icons/" ~ icon ~ ".svg" %}
     </label>
-    <div class="md-header__title" data-md-component="header-title">
+    <div class="md-header__title">
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
-          <span class="md-ellipsis" style="font-weight: 800; letter-spacing: -0.02em;">
+          <a href="{{ config.extra.homepage | d(nav.homepage.url, true) | url }}" class="md-ellipsis bw-header-brand">
             {{ config.site_name }}
-          </span>
+          </a>
         </div>
       </div>
     </div>
 
-    <!-- bearworks.uk Link -->
-    <div class="md-header__option">
-      <a href="https://bearworks.uk" class="md-header__link" style="display: flex; align-items: center; gap: 0.4rem; font-weight: 600; font-size: 0.75rem; color: var(--foreground); opacity: 0.8; text-decoration: none; margin-left: 0.5rem; padding: 0.2rem 0.6rem; border-radius: 1rem; background: rgba(0,0,0,0.03);">
-        <span class="icon-with-blob">
-          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layout-grid"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
-          <span class="blob blob-blue blob-sm"></span>
+    <!-- bearworks.uk Portal Shortcut -->
+    <div class="md-header__option bw-header-portal">
+      <a href="https://bearworks.uk/" class="bw-portal-link" rel="noopener">
+        <span class="bw-portal-link__icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
         </span>
-        bearworks.uk
+        <span class="bw-portal-link__label">bearworks.uk</span>
+        <span class="bw-portal-link__short">Portal</span>
+        <span class="bw-portal-link__arrow" aria-hidden="true">↗</span>
       </a>
     </div>
 

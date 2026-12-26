@@ -1,0 +1,298 @@
+# Bearworks Docs コンテンツカタログ（ハブページ・タイムライン・nav突合の正本）
+# 変更後は `uv run python scripts/build_hubs.py --write` を実行してハブMarkdownを再生成してください。
+
+timeline:
+  start_year: 1947
+  end_year: 2028
+  decades:
+    - year: 1950
+      label: "1950s"
+    - year: 1960
+      label: "1960s"
+    - year: 1970
+      label: "1970s"
+    - year: 1980
+      label: "1980s"
+    - year: 1990
+      label: "1990s"
+    - year: 2000
+      label: "2000s"
+    - year: 2010
+      label: "2010s"
+    - year: 2020
+      label: "2020s"
+  milestones:
+    - year: 1964
+      label: "System/360"
+    - year: 1971
+      label: "Intel 4004"
+    - year: 1981
+      label: "IBM PC"
+    - year: 1991
+      label: "Linux"
+    - year: 2007
+      label: "iPhone"
+    - year: 2017
+      label: "Transformer"
+
+statistics:
+  eyebrow: "LEARN ・ STATISTICS & ANALYSIS"
+  title: "統計・分析"
+  description: "統計検定2級の学習まとめと基礎理論から、実務の集計・検定・障害分析で陥りやすい落とし穴までを整理しています。"
+  groups:
+    - id: "statistics-basics"
+      title: "統計学の基礎"
+      items:
+        - file: "statistics_l2.md"
+          title: "統計検定2級 学習用まとめ"
+          tag: "シミュレーター付"
+          summary: "2級の全体像、記述統計の要点、t分布、確率分布シミュレーターへの入り口を整理。"
+        - file: "integrals-in-everyday-life.md"
+          title: "積分って、いつ使うの？ お風呂の水から電力量・統計まで"
+          tag: "図解・基礎"
+          summary: "水量や電力量の面積から、問い合わせの期待件数や統計の期待値まで、「小さく分けて足す」考え方を解説。"
+        - file: "univariate-descriptive-statistics.md"
+          title: "1変数記述統計"
+          tag: "記述統計"
+          summary: "平均値・中央値・分散・四分位数・歪度など、ひとつの変数の分布を要約する基礎指標。"
+        - file: "bivariate-descriptive-statistics.md"
+          title: "2変数記述統計"
+          tag: "記述統計"
+          summary: "散布図、共分散、相関係数、クロス集計表、単回帰分析など、変数間の関係を捉える手法。"
+    - id: "statistics-practice"
+      title: "分析の落とし穴・実務応用"
+      anchor: "practice"
+      items:
+        - file: "truncation-effect.md"
+          title: "切断効果（データ選択による相関の変化）"
+          tag: "分析の落とし穴"
+          summary: "データの切り出し方によって、本来ある相関が消えたり反転したりする現象の実例と解説。"
+        - file: "simpsons-paradox.md"
+          title: "シンプソンのパラドックス（集計構成比による相関・割合の逆転）"
+          tag: "分析の落とし穴"
+          summary: "全体では負の相関なのにグループ別では正になるなど、交絡要因で結論が逆転する仕組みを解説。"
+        - file: "anova-significance-effect-size-pitfall.md"
+          title: "有意差が出たのに効果は2%？ ― F値・p値・効果量の落とし穴"
+          tag: "分析の落とし穴"
+          summary: "一元配置分散分析で有意差（p<0.05）が出ても効果量η²が2%にとどまる例から、実務の判断軸を解説。"
+        - file: "independence-mutual-exclusivity-in-operations.md"
+          title: "独立と排反（問い合わせ・障害分析）"
+          tag: "実務応用"
+          summary: "問い合わせ件数の二重計上防止や、システム障害の共通原因リスク評価など、実務に役立つ考え方とチェックリスト。"
+
+data_science:
+  eyebrow: "MODELS ・ DATA SCIENCE"
+  title: "データサイエンス"
+  description: "統計検定DS発展のシラバス学習ノートと、Kaggle・手書き数字データを使った機械学習モデル理解・可視化・エラー分析をまとめています。"
+  groups:
+    - id: "ds-exam"
+      title: "試験対策・体系メモ"
+      items:
+        - file: "ds_dev.md"
+          title: "統計検定 DS発展 勉強メモ"
+          tag: "シラバス整理"
+          summary: "データサイエンス発展（DS発展）のシラバスに沿った学習ノート（AI利活用、数理基礎、Python、データハンドリングなど）。"
+    - id: "ds-ml"
+      title: "機械学習・モデル評価"
+      items:
+        - file: "random-forest-from-kaggle.md"
+          title: "Kaggleから学ぶランダムフォレスト"
+          tag: "コード再現"
+          summary: "手書き数字の予測を題材に、決定木100本の仕組み・ロジスティック回帰との比較・業務での使いどころを解説。"
+        - file: "multinomial-logistic-regression-from-kaggle.md"
+          title: "多項ロジスティック回帰の判断を可視化する"
+          tag: "コード再現"
+          summary: "数字0・1・9の重みをヒートマップで比較し、線形モデルが何を見て分類するかをコード付きで解説。"
+        - file: "machine-learning-error-analysis.md"
+          title: "機械学習はどこで間違えるのか？"
+          tag: "エラー分析"
+          summary: "正解率だけでは見えない誤答の偏りを、手書き数字の実画像・混同行列・2モデルの比較から分析。"
+        - file: "uncertain-predictions-human-review.md"
+          title: "AIが「自信のない予測」だけ、人に確認してもらうことはできる？"
+          tag: "運用設計"
+          summary: "予測スコアのしきい値を変えたときの自動判定の誤答と人間レビュー件数の変化を実データで検証。"
+    - id: "ds-cv"
+      title: "画像認識・CNN"
+      items:
+        - file: "cnn-digit-visual-guide.md"
+          title: "CNNはどう画像を読む？（図解）"
+          tag: "図解"
+          summary: "3×3フィルターの畳み込み、MaxPooling、28×28画像から予測までの流れを図で追う入門解説。"
+        - file: "cnn-learned-filters-feature-maps.md"
+          title: "CNNの学習済みフィルターと特徴マップを可視化する"
+          tag: "可視化・実験"
+          summary: "小型CNNを実際に学習し、フィルターの学習前後・数字ごとの特徴マップ・反応しなかったチャネルを観察。"
+
+tech_history:
+  eyebrow: "LABS ・ COMPUTER HISTORY"
+  title: "コンピュータ技術史"
+  description: "1950年代の初期AI・電卓・メインフレームから、データベース、CPU、PC、OS、LLM、シリコンバレー産業史までを5つの領域で整理しています。"
+  domains:
+    - id: "mainframe-db"
+      name: "メインフレーム・データベース"
+      eyebrow: "MAINFRAME & DB"
+      tint: "amber"
+      series:
+        - id: "ibm-mainframe"
+          nav_title: "IBMメインフレームの技術史"
+          title: "IBMメインフレームの技術史"
+          short_title: "IBMメインフレーム"
+          index_file: "ibm-mainframe-series.md"
+          episodes: 19
+          comics: 3
+          start_year: 1959
+          end_year: 2026
+          ongoing: true
+          era_label: "1959–現在"
+          dots: [1964, 1970, 1983, 2015]
+          summary: "IBM 1401・System/360の互換性、仮想記憶・仮想マシン、COBOLとWeb API連携（第1部・全10回）から、CICS・Db2・障害復旧・非同期連携・クラウドへの継承（第2部・全9回）まで。"
+        - id: "japan-mainframe"
+          nav_title: "日本のメインフレーム技術史"
+          title: "日本のメインフレーム技術史"
+          short_title: "日本のメインフレーム"
+          index_file: "japan-mainframe-series.md"
+          episodes: 7
+          comics: 0
+          start_year: 1962
+          end_year: 2026
+          ongoing: true
+          era_label: "1962–2026"
+          dots: [1962, 1974, 1995]
+          summary: "1962年の国産大型機FONTAC、富士通・日立のIBM互換Mシリーズ、アムダール、NECのACOS、オープン化、2026年時点のAI時代に向けた基幹システム刷新まで。"
+        - id: "db-history"
+          nav_title: "データベース技術史"
+          title: "データベース技術史"
+          short_title: "データベース技術史"
+          index_file: "db-history-series.md"
+          episodes: 7
+          comics: 0
+          start_year: 1970
+          end_year: 2026
+          ongoing: true
+          era_label: "1970–現在"
+          dots: [1970, 1979, 1996, 2012]
+          summary: "1970年の関係データモデル誕生からSystem R・Db2、Oracle・SQL Server、PostgreSQL、MySQL、クラウドDB・分散SQL、BigQueryまで。"
+    - id: "hardware-pc"
+      name: "半導体・PC"
+      eyebrow: "HARDWARE & PC"
+      tint: "rose"
+      series:
+        - id: "cpu-history"
+          nav_title: "電卓からCPUへ"
+          title: "電卓からCPUへ"
+          short_title: "電卓からCPUへ"
+          index_file: "cpu-history-series.md"
+          episodes: 6
+          comics: 0
+          start_year: 1957
+          end_year: 2026
+          ongoing: true
+          era_label: "1957–現在"
+          dots: [1964, 1971, 1978, 1988]
+          summary: "1957年の計算機・1964年以降の電卓競争、ビジコンとIntel、嶋正利とIntel 4004、8080・Z80、x86とIBM PC、日本の半導体産業のその後まで。"
+        - id: "pc-history"
+          nav_title: "PCメーカー盛衰史"
+          title: "PCメーカー盛衰史"
+          short_title: "PCメーカー盛衰史"
+          index_file: "pc-history-series.md"
+          episodes: 7
+          comics: 0
+          start_year: 1981
+          end_year: 2026
+          ongoing: true
+          era_label: "1981–2026"
+          dots: [1981, 1992, 2005]
+          summary: "1981年のIBM PCと互換機、Compaq・Dell、Wintel、日本のノートPCとThinkPad、2005年のLenovo売却、日本のPC事業再編、2026年のPC市場まで。"
+    - id: "os"
+      name: "OS"
+      eyebrow: "OPERATING SYSTEMS"
+      tint: "mint"
+      series:
+        - id: "unix-history"
+          nav_title: "UNIXからLinuxへ"
+          title: "UNIXからLinuxへ"
+          short_title: "UNIXからLinuxへ"
+          index_file: "unix-history-series.md"
+          episodes: 7
+          comics: 0
+          start_year: 1965
+          end_year: 2026
+          ongoing: true
+          era_label: "1965–現在"
+          dots: [1969, 1983, 1991, 2013]
+          summary: "1965年のMulticsと1969年のUNIX誕生、C言語と設計思想、BSDと商用UNIX、GNU、Linuxカーネル、ディストリビューション、Android・クラウド・コンテナまで。"
+        - id: "apple-os"
+          nav_title: "AppleのOS再生史"
+          title: "AppleのOS再生史"
+          short_title: "AppleのOS再生史"
+          index_file: "apple-os-history-series.md"
+          episodes: 6
+          comics: 0
+          start_year: 1984
+          end_year: 2026
+          ongoing: true
+          era_label: "1984–現在"
+          dots: [1984, 1997, 2001, 2007]
+          summary: "1984年の初代MacintoshとClassic Mac OS、Coplandの行き詰まり、BeOS vs NeXTSTEP、Mac OS X、iPhone・iPadへの継承、Windows NTとの比較まで。"
+        - id: "tron-history"
+          nav_title: "日本のTRON技術史"
+          title: "日本のTRON技術史"
+          short_title: "日本のTRON技術史"
+          index_file: "tron-history-series.md"
+          episodes: 4
+          comics: 0
+          start_year: 1984
+          end_year: 2026
+          ongoing: true
+          era_label: "1984–現在"
+          dots: [1984, 1990, 2004]
+          summary: "1984年に始まった坂村健とTRONプロジェクト、BTRONの挑戦、ITRONと組み込み機器、T-Kernel・IoT・国際標準まで。"
+    - id: "ai-analytics"
+      name: "AI・データ分析"
+      eyebrow: "AI & DATA ANALYTICS"
+      tint: "sky"
+      series:
+        - id: "ibm-ai"
+          nav_title: "IBMのAI・データ分析史"
+          title: "IBMのAI・データ分析史"
+          short_title: "IBMのAI・データ分析史"
+          index_file: "ibm-ai-history-series.md"
+          episodes: 6
+          comics: 0
+          start_year: 1952
+          end_year: 2026
+          ongoing: true
+          era_label: "1952–2026"
+          dots: [1952, 1997, 2011]
+          summary: "1952年のチェッカーズ研究と初期ゲームAI、1997年のDeep Blue、大規模並列計算・データマイニング、Cognos・SPSS、2011年のWatson、2026年のwatsonxと量子コンピュータまで。"
+        - id: "llm-history"
+          nav_title: "LLMの技術史"
+          title: "LLMの技術史"
+          short_title: "LLMの技術史"
+          index_file: "llm-history-series.md"
+          episodes: 7
+          comics: 0
+          start_year: 1990
+          end_year: 2026
+          ongoing: true
+          era_label: "1990s–現在"
+          dots: [1997, 2017, 2022]
+          summary: "1990年代の統計的言語モデル・LSTMから2017年のTransformer誕生、BERTとGPT、GPT-3、ChatGPT、Llama・Qwen公開モデル、推論モデルとAIエージェントまで。"
+    - id: "industry"
+      name: "産業・エコシステム史"
+      eyebrow: "INDUSTRY & ECOSYSTEM"
+      tint: "lavender"
+      series:
+        - id: "paypal-history"
+          nav_title: "PayPalとシリコンバレー"
+          title: "PayPalとシリコンバレー"
+          short_title: "PayPalとシリコンバレー"
+          index_file: "paypal-history-series.md"
+          episodes: 5
+          comics: 0
+          start_year: 1998
+          end_year: 2026
+          ongoing: true
+          era_label: "1998–2026"
+          dots: [1998, 2002, 2007]
+          summary: "1998年のConfinity・X.com設立と合併、PayPalの成長とeBay買収、Peter ThielとPalantir、YouTube・LinkedInを生んだ人材・資本ネットワークの2026年までの展開。"
