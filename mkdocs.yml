@@ -39,7 +39,7 @@ nav:
               - 【コミック】新型機に、旧型機のふりをさせたIBM: ibm-1401-comic.md
               - 本命の機能を、後回しにしたIBM（System/370）: ibm-system-370.md
               - 【コミック】本命の機能を、後回しにしたIBM: ibm-system-370-comic.md
-              - IBM VM/370と仮想マシン: ibm-vm-370.md
+              - まだない機械の上で、OSを作ったIBM（VM/370）: ibm-vm-370.md
               - MVSのアドレス空間: ibm-mvs.md
               - 24ビットから64ビットへの拡張: ibm-addressing-modes.md
               - LPARとz/VMの二層の仮想化: ibm-lpar-zvm.md

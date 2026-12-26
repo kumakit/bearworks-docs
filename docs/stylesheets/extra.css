@@ -1306,3 +1306,91 @@ body {
 .history-figure .hf-branch .hf-pic {
   margin-top: 0.7rem;
 }
+
+/* 暗い配色では太字が白に固定されるため、図の中では周りの文字色に合わせる */
+.md-typeset .history-figure strong {
+  color: inherit;
+}
+
+.history-figure .hf-trio {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.history-figure .hf-vm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.7rem;
+  padding: 0.5rem 0.3rem;
+  border: 2px dashed var(--hf-main);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.md-typeset .history-figure .hf-vm .hf-core {
+  margin: 0;
+  padding: 0.2rem 0.5rem;
+  white-space: nowrap;
+}
+
+.md-typeset .history-figure .hf-vm .hf-label {
+  margin-top: 0;
+}
+
+.md-typeset .history-figure .hf-vm--wide > img {
+  height: 4.6rem;
+}
+
+.history-figure .hf-slab {
+  margin-top: 0.7rem;
+  border-radius: 8px;
+}
+
+.history-figure .hf-slab--tall {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  border: 2px solid var(--hf-main);
+  background: #fff;
+  color: var(--hf-main);
+}
+
+.history-figure .hf-base {
+  margin-top: 0.7rem;
+}
+
+.history-figure .hf-carry {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  word-break: keep-all;
+  --hf-main: #1e4fa3;
+  color: var(--md-default-fg-color);
+}
+
+@media screen and (min-width: 45em) {
+  .md-typeset .history-figure--carry {
+    grid-template-columns: minmax(0, 1fr) 4.2rem minmax(0, 1fr);
+  }
+
+  .history-figure--carry .hf-panel--emu {
+    align-self: end;
+  }
+
+  .history-figure--carry figcaption {
+    grid-column: 1 / -1;
+  }
+
+  .history-figure .hf-carry .hf-arrow {
+    transform: rotate(-90deg);
+  }
+}
+
+[data-md-color-scheme="slate"] .history-figure .hf-carry {
+  --hf-main: #8fb4f5;
+}
