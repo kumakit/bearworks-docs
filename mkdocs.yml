@@ -28,6 +28,7 @@ nav:
       - 売れ筋を自ら時代遅れにしたIBM（System/360）: ibm-system-360.md
       - 【コミック】売れ筋を自ら時代遅れにしたIBM: ibm-system-360-comic.md
       - 新型機に、旧型機のふりをさせたIBM（IBM 1401）: ibm-1401-emulation.md
+      - 【コミック】新型機に、旧型機のふりをさせたIBM: ibm-1401-comic.md
       - System/370は、何を引き継ぎ、何を変えたのか？: ibm-system-370.md
       - IBM VM/370と仮想マシン: ibm-vm-370.md
       - MVSのアドレス空間: ibm-mvs.md
