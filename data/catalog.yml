@@ -139,7 +139,7 @@ tech_history:
           short_title: "IBMメインフレーム"
           index_file: "ibm-mainframe-series.md"
           episodes: 19
-          comics: 3
+          comics: 4
           start_year: 1959
           end_year: 2026
           ongoing: true
