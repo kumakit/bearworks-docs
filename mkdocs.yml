@@ -42,6 +42,7 @@ nav:
               - まだない機械の上で、OSを作ったIBM（VM/370）: ibm-vm-370.md
               - 【コミック】まだない機械の上で、OSを作ったIBM: ibm-vm-370-comic.md
               - 見つかった抜け穴は直す、と約束したIBM（MVS）: ibm-mvs.md
+              - 【コミック】見つかった抜け穴は直す、と約束したIBM: ibm-mvs-comic.md
               - 24ビットから64ビットへの拡張: ibm-addressing-modes.md
               - LPARとz/VMの二層の仮想化: ibm-lpar-zvm.md
               - Parallel Sysplexとデータ共有: ibm-parallel-sysplex.md
