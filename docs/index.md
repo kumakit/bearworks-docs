@@ -24,7 +24,7 @@ hide:
   <section class="bw-section">
     <div class="bw-section__head">
       <h2 class="bw-section__title">カテゴリから探す</h2>
-      <span class="bw-section__meta">統計・分析 8記事 / データサイエンス 7記事 / コンピュータ技術史 全11連載（本編81回・コミック4本）</span>
+      <span class="bw-section__meta">統計・分析 8記事 / データサイエンス 7記事 / コンピュータ技術史 全11連載（本編81回・コミック5本）</span>
     </div>
     <div class="bw-grid bw-grid--3">
       <a id="statistics" class="bw-card bw-card--lavender" href="statistics/">
@@ -58,7 +58,7 @@ hide:
             <span class="bw-card__badge">全11連載</span>
           </div>
           <div class="bw-card__title">コンピュータ技術史</div>
-          <p class="bw-card__desc">メインフレーム、DB、半導体・PC、OS、AI・データ分析、シリコンバレー産業史まで5領域・全11連載（本編81回・コミック4本）を年代軸で俯瞰。</p>
+          <p class="bw-card__desc">メインフレーム、DB、半導体・PC、OS、AI・データ分析、シリコンバレー産業史まで5領域・全11連載（本編81回・コミック5本）を年代軸で俯瞰。</p>
         </div>
         <div class="bw-card__foot"><span>タイムライン＆一覧を開く</span><span class="bw-card__arrow" aria-hidden="true">→</span></div>
       </a>
