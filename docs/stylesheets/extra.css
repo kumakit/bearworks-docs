@@ -1461,3 +1461,102 @@ body {
 .md-typeset .history-figure .hf-cell--b {
   background: #f3dcbc;
 }
+
+/* ビットの欄を帯で示す図（24ビットから64ビットへの記事） */
+.history-figure .hf-bits {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+  gap: 3px;
+}
+
+.history-figure .hf-bits--mode {
+  grid-template-columns: 2.4rem minmax(0, 1fr);
+}
+
+.md-typeset .history-figure .hf-bits p {
+  display: grid;
+  place-content: center;
+  padding: 0.55rem 0.25rem;
+  border-radius: 6px;
+  font-size: 0.72rem;
+  line-height: 1.45;
+}
+
+.md-typeset .history-figure .hf-bits--scale p {
+  padding: 0 0 0.2rem;
+  border-bottom: 2px solid var(--hf-main);
+  border-radius: 0;
+  color: var(--hf-main);
+  font-weight: 700;
+}
+
+.history-figure .hf-bitrow {
+  margin-top: 0.7rem;
+}
+
+.md-typeset .history-figure .hf-bitrow .hf-label {
+  margin: 0 0 0.25rem;
+  text-align: left;
+}
+
+.md-typeset .history-figure .hf-bit--addr {
+  background: #cfe0fa;
+}
+
+.md-typeset .history-figure .hf-bit--used {
+  background: #f3dcbc;
+}
+
+.md-typeset .history-figure .hf-bit--free {
+  border: 2px dashed #94a3b8;
+  background: #fff;
+}
+
+/* 番地の範囲を縦に積む図 */
+.history-figure .hf-tower {
+  width: min(100%, 26rem);
+  margin-inline: auto;
+}
+
+.history-figure .hf-floor {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8rem 0.6rem;
+}
+
+.history-figure .hf-floor--64 {
+  min-height: 8rem;
+  background: linear-gradient(#f7faff, #dbe8fc);
+}
+
+.history-figure .hf-floor--31 {
+  background: #cfe0fa;
+}
+
+.history-figure .hf-floor--24 {
+  background: #f3dcbc;
+}
+
+.md-typeset .history-figure .hf-mark {
+  padding: 0.15rem 0;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.md-typeset .history-figure .hf-mark--line {
+  border-block: 2px solid var(--hf-main);
+  background: #fff;
+  color: var(--hf-main);
+}
+
+.history-figure .hf-floor--gap {
+  padding: 0.2rem 0.6rem 0.8rem;
+  background: repeating-linear-gradient(135deg, #f1f5f9 0 8px, #e2e8f0 8px 16px);
+}
+
+.md-typeset .history-figure .hf-mark--thin {
+  border-top: 2px dashed #94a3b8;
+  background: #fff;
+}
