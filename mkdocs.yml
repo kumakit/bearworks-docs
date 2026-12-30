@@ -51,7 +51,7 @@ nav:
               - 人のふりをして、端末を操作したプログラム（Web API）: ibm-zos-connect.md
               - 見込みは50本だった（CICS）: cics-terminal-orders.md
               - 5ページのプログラムを、1行に（System RとDB2）: system-r-db2.md
-              - Db2のロックとコミット: db2-order-locks.md
+              - 取引は、結婚式に似ている（ロック）: db2-order-locks.md
               - ARIESとデータベースの障害復旧: aries-recovery.md
               - 再送と二重登録を防ぐ技術: order-retry-idempotency.md
               - 分散トランザクションと二相コミット: distributed-two-phase-commit.md
