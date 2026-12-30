@@ -11,7 +11,7 @@ hide:
   <section class="bw-hero bw-hero--sky">
     <div class="bw-hero__body">
       <span class="bw-eyebrow" style="color:var(--bw-sky-fg);">LABS ・ COMPUTER HISTORY</span>
-      <h1>コンピュータ技術史（全11連載・本編81回・コミック5本）</h1>
+      <h1>コンピュータ技術史（全11連載・本編81回・コミック6本）</h1>
       <p>1950年代の初期AI・電卓・メインフレームから、データベース、CPU、PC、OS、LLM、シリコンバレー産業史までを5つの領域で整理しています。</p>
     </div>
   </section>
@@ -66,9 +66,9 @@ hide:
             </div>
             <div class="bw-tl-lane__tracks">
               <div class="bw-tl-track">
-                <a class="bw-tl-bar bw-tl-bar--ongoing" href="../ibm-mainframe-series/" style="left:14.81%;width:82.72%;" title="IBMメインフレームの技術史（1959–現在・全19回・コミック5本）">
+                <a class="bw-tl-bar bw-tl-bar--ongoing" href="../ibm-mainframe-series/" style="left:14.81%;width:82.72%;" title="IBMメインフレームの技術史（1959–現在・全19回・コミック6本）">
                   <span class="bw-tl-bar__name">IBMメインフレーム</span>
-                  <span class="bw-tl-bar__meta">1959–現在 / 全19回・コミック5本</span>
+                  <span class="bw-tl-bar__meta">1959–現在 / 全19回・コミック6本</span>
                   <span class="bw-tl-dot" style="left:7.5%;" aria-hidden="true"></span><span class="bw-tl-dot" style="left:16.4%;" aria-hidden="true"></span><span class="bw-tl-dot" style="left:35.8%;" aria-hidden="true"></span><span class="bw-tl-dot" style="left:83.6%;" aria-hidden="true"></span>
                 </a>
               </div>
@@ -188,7 +188,7 @@ hide:
   <section class="bw-section bw-domains-section" id="domains">
     <div class="bw-section__head">
       <h2 class="bw-section__title">5つの領域から連載を選ぶ</h2>
-      <span class="bw-section__meta">全11連載（本編81回・コミック5本）</span>
+      <span class="bw-section__meta">全11連載（本編81回・コミック6本）</span>
     </div>
     <div class="bw-section" id="mainframe-db">
       <div class="bw-domain-head">
@@ -201,7 +201,7 @@ hide:
           <div>
             <div class="bw-card__top">
               <span class="bw-card__eyebrow">1959–現在</span>
-              <span class="bw-card__badge">全19回・コミック5本</span>
+              <span class="bw-card__badge">全19回・コミック6本</span>
             </div>
             <div class="bw-card__title">IBMメインフレームの技術史</div>
             <p class="bw-card__desc">IBM 1401・System/360の互換性、仮想記憶・仮想マシン、COBOLとWeb API連携（第1部・全10回）から、CICS・Db2・障害復旧・非同期連携・クラウドへの継承（第2部・全9回）まで。</p>
