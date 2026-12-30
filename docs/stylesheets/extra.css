@@ -1560,3 +1560,191 @@ body {
   border-top: 2px dashed #94a3b8;
   background: #fff;
 }
+
+/* 機械とソフトの分担、区画の入れ子、2列の年表（LPARとz/VMの記事） */
+.md-typeset .history-figure .hf-step {
+  margin-bottom: 0.35rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.history-figure .hf-layers + .hf-arrow {
+  margin-inline: auto;
+}
+
+.history-figure .hf-layers {
+  display: grid;
+  gap: 4px;
+}
+
+.history-figure .hf-lrow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+}
+
+.md-typeset .history-figure .hf-layers p,
+.md-typeset .history-figure .hf-hard,
+.md-typeset .history-figure .hf-os {
+  padding: 0.45rem 0.3rem;
+  border-radius: 6px;
+  font-size: 0.72rem;
+  line-height: 1.5;
+}
+
+.md-typeset .history-figure .hf-lrow p {
+  display: grid;
+  place-content: center;
+  border: 1px solid #94a3b8;
+  background: #fff;
+}
+
+.md-typeset .history-figure .hf-lrow--lpar p {
+  min-height: 4.2rem;
+  border: 2px solid var(--hf-main);
+}
+
+.md-typeset .history-figure .hf-lrow small {
+  display: block;
+  color: var(--hf-main);
+  font-size: 0.65rem;
+  font-weight: 700;
+}
+
+.history-figure .hf-layers strong,
+.history-figure .hf-hard strong {
+  display: inline-block;
+  margin-right: 0.5em;
+}
+
+.md-typeset .history-figure .hf-layers .hf-soft {
+  padding-block: 1.1rem;
+  background: #f3dcbc;
+}
+
+.md-typeset .history-figure .hf-layers .hf-soft--thin {
+  padding-block: 0.3rem;
+}
+
+.md-typeset .history-figure .hf-hard {
+  background: #cfe0fa;
+}
+
+.md-typeset .history-figure .hf-layers .hf-hard--tall {
+  padding-block: 1.25rem;
+}
+
+.history-figure .hf-build {
+  display: grid;
+  gap: 8px;
+  width: min(100%, 34rem);
+  margin-inline: auto;
+  padding: 8px;
+  border: 3px solid var(--hf-main);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.history-figure .hf-lpar {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.35rem;
+  padding: 0.5rem;
+  border: 2px solid #1e4fa3;
+  border-radius: 10px;
+  background: #f7faff;
+}
+
+.history-figure .hf-lpar--vm {
+  border-color: #b4540a;
+  background: #fffbf5;
+}
+
+.md-typeset .history-figure .hf-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.md-typeset .history-figure .hf-os {
+  margin-top: auto;
+  background: #e2e8f0;
+  font-weight: 700;
+}
+
+.md-typeset .history-figure .hf-os--vm {
+  background: #f3dcbc;
+}
+
+.history-figure .hf-pay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+}
+
+.history-figure .hf-pay .hf-pic {
+  width: 4rem;
+  height: auto;
+}
+
+.history-figure .hf-vms {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  flex: 1;
+}
+
+.history-figure .hf-vms > div {
+  display: flex;
+  flex-direction: column;
+  padding: 0.4rem 0.3rem;
+  border: 2px dashed #b4540a;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.md-typeset .history-figure .hf-hard--base {
+  background: #a9c6f5;
+}
+
+.md-typeset .history-figure table.hf-years {
+  display: table;
+  width: min(100%, 34rem);
+  margin: 0 auto;
+  border: 0;
+  border-collapse: collapse;
+  background: #fff;
+  color: inherit;
+  font-size: 0.75rem;
+}
+
+.md-typeset .history-figure .hf-years :is(th, td) {
+  min-width: 0;
+  padding: 0.5rem 0.4rem;
+  border: 1px solid #cfdcf0;
+  color: inherit;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.md-typeset .history-figure .hf-years tbody th {
+  white-space: nowrap;
+}
+
+.md-typeset .history-figure .hf-years thead th {
+  background: #dbe8fc;
+}
+
+.md-typeset .history-figure .hf-years tbody tr:hover {
+  background: none;
+}
+
+.md-typeset .history-figure .hf-years td {
+  width: 42%;
+}
+
+.md-typeset .history-figure .hf-none {
+  color: #64748b;
+  font-size: 0.68rem;
+}

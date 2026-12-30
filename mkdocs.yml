@@ -45,7 +45,7 @@ nav:
               - 【コミック】見つかった抜け穴は直す、と約束したIBM: ibm-mvs-comic.md
               - 空いていた8ビットは、もう使われていた（24〜64ビット）: ibm-addressing-modes.md
               - 【コミック】空いていた8ビットは、もう使われていた: ibm-addressing-modes-comic.md
-              - LPARとz/VMの二層の仮想化: ibm-lpar-zvm.md
+              - IBMが追う側に回った「1台を分ける」技術（LPARとz/VM）: ibm-lpar-zvm.md
               - Parallel Sysplexとデータ共有: ibm-parallel-sysplex.md
               - Linux on IBM Z: ibm-linux-on-z.md
               - COBOL業務とWeb API: ibm-zos-connect.md
