@@ -53,7 +53,7 @@ nav:
               - 5ページのプログラムを、1行に（System RとDB2）: system-r-db2.md
               - 取引は、結婚式に似ている（ロック）: db2-order-locks.md
               - パンくずを、鳥に食べられないように（ARIES）: aries-recovery.md
-              - 再送と二重登録を防ぐ技術: order-retry-idempotency.md
+              - 返事が来ない。もう一度、押していいのか（再送）: order-retry-idempotency.md
               - 分散トランザクションと二相コミット: distributed-two-phase-commit.md
               - IBM MQとメッセージキュー: ibm-mq-messaging.md
               - 非同期連携と結果整合性: eventual-consistency.md
