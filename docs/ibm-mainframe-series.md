@@ -36,9 +36,9 @@ title: IBMメインフレームの技術史（連載目次）
 
     仮想マシンの本家だったIBMが、VMを入れずに1台を区切る製品ではAmdahl社の後を追いました。追加機能だったLPARが、すべてのOSが乗る土台になるまでを紹介します。
 
-8. [**Parallel Sysplexでは、複数のz/OSがどう協調するのか？**](ibm-parallel-sysplex.md)
+8. [**遅いCPUで、1台の限界を超える（Parallel Sysplex）**](ibm-parallel-sysplex.md)
 
-    複数のDb2が同じ在庫データを扱う例で、Coupling Facilityがロックやキャッシュを調整する役割を説明します。
+    安く作れるが1個ずつは遅いCPUに切り替えたIBMが、複数の大型機に同じデータを扱わせて力を補うまでを、残り1個の在庫の例で紹介します。
 
 9. [**Linuxは、どうやってIBMのメインフレームで動くようになったのか？**](ibm-linux-on-z.md)
 

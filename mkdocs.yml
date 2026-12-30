@@ -46,7 +46,7 @@ nav:
               - 空いていた8ビットは、もう使われていた（24〜64ビット）: ibm-addressing-modes.md
               - 【コミック】空いていた8ビットは、もう使われていた: ibm-addressing-modes-comic.md
               - IBMが追う側に回った「1台を分ける」技術（LPARとz/VM）: ibm-lpar-zvm.md
-              - Parallel Sysplexとデータ共有: ibm-parallel-sysplex.md
+              - 遅いCPUで、1台の限界を超える（Parallel Sysplex）: ibm-parallel-sysplex.md
               - Linux on IBM Z: ibm-linux-on-z.md
               - COBOL業務とWeb API: ibm-zos-connect.md
               - CICSと端末からの注文処理: cics-terminal-orders.md
