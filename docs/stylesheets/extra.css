@@ -1763,3 +1763,10 @@ body {
   overflow-wrap: normal;
   word-break: keep-all;
 }
+
+/* 折り返しを文節で行う3列の表（Linuxの記事から） */
+.md-typeset .history-figure .hf-years--parts :is(th, td) {
+  padding-inline: 0.25rem;
+  overflow-wrap: normal;
+  word-break: keep-all;
+}
