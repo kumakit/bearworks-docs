@@ -1770,3 +1770,23 @@ body {
   overflow-wrap: normal;
   word-break: keep-all;
 }
+
+/* 端末の画面を模した欄（Web APIの記事） */
+.md-typeset .history-figure .hf-screen {
+  margin: 0.4rem 0;
+  padding: 0.7rem 0.8rem;
+  border-radius: 0.4rem;
+  background: #10231a;
+  color: #8ff0b0;
+  font-family: "BIZ UDGothic", "MS Gothic", "Noto Sans Mono CJK JP", monospace;
+  font-size: 0.72rem;
+  line-height: 1.6;
+  text-align: left;
+  white-space: pre;
+}
+
+.md-typeset .history-figure .hf-screen mark {
+  background: #ffd666;
+  color: #10231a;
+  padding: 0 0.15rem;
+}
