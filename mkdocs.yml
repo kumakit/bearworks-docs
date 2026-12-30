@@ -49,7 +49,7 @@ nav:
               - 遅いCPUで、1台の限界を超える（Parallel Sysplex）: ibm-parallel-sysplex.md
               - 同じ大型機に、二つのLinux（Linux on IBM Z）: ibm-linux-on-z.md
               - 人のふりをして、端末を操作したプログラム（Web API）: ibm-zos-connect.md
-              - CICSと端末からの注文処理: cics-terminal-orders.md
+              - 見込みは50本だった（CICS）: cics-terminal-orders.md
               - System RとDb2のデータ処理: system-r-db2.md
               - Db2のロックとコミット: db2-order-locks.md
               - ARIESとデータベースの障害復旧: aries-recovery.md
