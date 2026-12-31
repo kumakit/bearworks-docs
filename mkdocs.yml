@@ -52,6 +52,7 @@ nav:
               - 同じ大型機に、二つのLinux（Linux on IBM Z）: ibm-linux-on-z.md
               - 【コミック】同じ大型機に、二つのLinux: ibm-linux-on-z-comic.md
               - 人のふりをして、端末を操作したプログラム（Web API）: ibm-zos-connect.md
+              - 【コミック】人のふりをして、端末を操作したプログラム: ibm-zos-connect-comic.md
               - 見込みは50本だった（CICS）: cics-terminal-orders.md
               - 5ページのプログラムを、1行に（System RとDB2）: system-r-db2.md
               - 取引は、結婚式に似ている（ロック）: db2-order-locks.md
