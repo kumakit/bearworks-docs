@@ -46,6 +46,7 @@ nav:
               - 空いていた8ビットは、もう使われていた（24〜64ビット）: ibm-addressing-modes.md
               - 【コミック】空いていた8ビットは、もう使われていた: ibm-addressing-modes-comic.md
               - IBMが追う側に回った「1台を分ける」技術（LPARとz/VM）: ibm-lpar-zvm.md
+              - 【コミック】IBMが追う側に回った「1台を分ける」技術: ibm-lpar-zvm-comic.md
               - 遅いCPUで、1台の限界を超える（Parallel Sysplex）: ibm-parallel-sysplex.md
               - 【コミック】遅いCPUで、1台の限界を超える: ibm-parallel-sysplex-comic.md
               - 同じ大型機に、二つのLinux（Linux on IBM Z）: ibm-linux-on-z.md
