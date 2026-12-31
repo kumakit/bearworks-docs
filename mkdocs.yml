@@ -56,6 +56,7 @@ nav:
               - 見込みは50本だった（CICS）: cics-terminal-orders.md
               - 【コミック】見込みは50本だった（CICS）: cics-terminal-orders-comic.md
               - 5ページのプログラムを、1行に（System RとDB2）: system-r-db2.md
+              - 【コミック】5ページのプログラムを、1行に（System RとDB2）: system-r-db2-comic.md
               - 取引は、結婚式に似ている（ロック）: db2-order-locks.md
               - パンくずを、鳥に食べられないように（ARIES）: aries-recovery.md
               - 返事が来ない。もう一度、押していいのか（再送）: order-retry-idempotency.md
