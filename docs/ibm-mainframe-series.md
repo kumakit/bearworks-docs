@@ -34,7 +34,7 @@ title: IBMメインフレームの技術史（連載目次）
 
 7. [**IBMが追う側に回った「1台を分ける」技術（LPARとz/VM）**](ibm-lpar-zvm.md)
 
-    仮想マシンの本家だったIBMが、VMを入れずに1台を区切る製品ではAmdahl社の後を追いました。追加機能だったLPARが、すべてのOSが乗る土台になるまでを紹介します。
+    仮想マシンの本家だったIBMが、VMを入れずに1台を区切る製品ではAmdahl社の後を追いました。追加機能だったLPARが、すべてのOSが乗る土台になるまでを紹介します。[コミック版](ibm-lpar-zvm-comic.md)もあります。
 
 8. [**遅いCPUで、1台の限界を超える（Parallel Sysplex）**](ibm-parallel-sysplex.md)
 
