@@ -38,7 +38,7 @@ title: IBMメインフレームの技術史（連載目次）
 
 8. [**遅いCPUで、1台の限界を超える（Parallel Sysplex）**](ibm-parallel-sysplex.md)
 
-    安く作れるが1個ずつは遅いCPUに切り替えたIBMが、複数の大型機に同じデータを扱わせて力を補うまでを、残り1個の在庫の例で紹介します。
+    安く作れるが1個ずつは遅いCPUに切り替えたIBMが、複数の大型機に同じデータを扱わせて力を補うまでを、残り1個の在庫の例で紹介します。[コミック版](ibm-parallel-sysplex-comic.md)もあります。
 
 9. [**同じ大型機に、二つのLinux（Linux on IBM Z）**](ibm-linux-on-z.md)
 
