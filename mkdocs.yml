@@ -57,7 +57,7 @@ nav:
               - 100万マルクの引き出しを、開けるか開けないか（二相コミット）: distributed-two-phase-commit.md
               - 「配達を保証します」を、なぜ書き換えたのか（IBM MQ）: ibm-mq-messaging.md
               - 消したはずの商品が、買い物かごに戻ってくる（結果整合性）: eventual-consistency.md
-              - メインフレームからクラウドへ: mainframe-to-cloud.md
+              - データは無事に引っ越した。なのに、口座が見られない（クラウドへ）: mainframe-to-cloud.md
           - 日本のメインフレーム技術史:
               - 連載目次: japan-mainframe-series.md
               - 国産大型コンピュータFONTAC: japan-mainframe-fontac.md
