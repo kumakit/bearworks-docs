@@ -56,7 +56,7 @@ nav:
               - 返事が来ない。もう一度、押していいのか（再送）: order-retry-idempotency.md
               - 100万マルクの引き出しを、開けるか開けないか（二相コミット）: distributed-two-phase-commit.md
               - 「配達を保証します」を、なぜ書き換えたのか（IBM MQ）: ibm-mq-messaging.md
-              - 非同期連携と結果整合性: eventual-consistency.md
+              - 消したはずの商品が、買い物かごに戻ってくる（結果整合性）: eventual-consistency.md
               - メインフレームからクラウドへ: mainframe-to-cloud.md
           - 日本のメインフレーム技術史:
               - 連載目次: japan-mainframe-series.md
